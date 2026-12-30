@@ -1,0 +1,216 @@
+{
+  "title": "Game 2 - Crosswinds",
+  "description": "Oceans, empires, revolutions in science and a few hidden borders.",
+  "questions": [
+    {
+      "difficulty": 1,
+      "category": "Geography",
+      "question": "Which is the largest ocean on Earth?",
+      "options": [
+        "The Atlantic",
+        "The Indian",
+        "The Arctic",
+        "The Pacific"
+      ],
+      "correct": "D",
+      "explanation": "The Pacific covers more area than all of Earth's land combined.",
+      "source": "NOAA"
+    },
+    {
+      "difficulty": 2,
+      "category": "Entertainment",
+      "question": "How many strings does a standard violin have?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+      ],
+      "correct": "A",
+      "explanation": "A violin's four strings are tuned to G, D, A and E.",
+      "source": ""
+    },
+    {
+      "difficulty": 3,
+      "category": "Culture",
+      "question": "Which country presented the Statue of Liberty to the United States?",
+      "options": [
+        "France",
+        "The United Kingdom",
+        "Italy",
+        "Spain"
+      ],
+      "correct": "A",
+      "explanation": "A gift from the people of France, the statue was dedicated in New York Harbor in 1886.",
+      "source": "US National Park Service"
+    },
+    {
+      "difficulty": 4,
+      "category": "Sport",
+      "question": "In tennis, which word is used for a score of zero?",
+      "options": [
+        "Love",
+        "Duck",
+        "Nil",
+        "Blank"
+      ],
+      "correct": "A",
+      "explanation": "Tennis calls zero 'love'. Cricket has the 'duck' and football usually says 'nil'.",
+      "source": "ITF Rules of Tennis"
+    },
+    {
+      "difficulty": 5,
+      "category": "History",
+      "question": "In which year did the Berlin Wall fall?",
+      "options": [
+        "1989",
+        "1987",
+        "1991",
+        "1985"
+      ],
+      "correct": "A",
+      "explanation": "East German authorities opened the border crossings on 9 November 1989.",
+      "source": ""
+    },
+    {
+      "difficulty": 6,
+      "category": "Geography",
+      "question": "What is the capital city of Canada?",
+      "options": [
+        "Ottawa",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "correct": "A",
+      "explanation": "Queen Victoria chose Ottawa as the capital of the Province of Canada in 1857.",
+      "source": "Government of Canada"
+    },
+    {
+      "difficulty": 7,
+      "category": "Literature",
+      "question": "Who wrote the 1958 novel 'Things Fall Apart'?",
+      "options": [
+        "Chinua Achebe",
+        "Wole Soyinka",
+        "Ngũgĩ wa Thiong'o",
+        "Ben Okri"
+      ],
+      "correct": "A",
+      "explanation": "Achebe's novel follows Okonkwo, an Igbo man, as colonial rule arrives in Nigeria.",
+      "source": ""
+    },
+    {
+      "difficulty": 8,
+      "category": "Science",
+      "question": "Which astronomer formulated the three laws of planetary motion?",
+      "options": [
+        "Johannes Kepler",
+        "Galileo Galilei",
+        "Nicolaus Copernicus",
+        "Tycho Brahe"
+      ],
+      "correct": "A",
+      "explanation": "Kepler derived the laws using Tycho Brahe's precise observations, publishing them between 1609 and 1619.",
+      "source": "NASA"
+    },
+    {
+      "difficulty": 9,
+      "category": "Politics",
+      "question": "In 1893, which became the first self-governing country to give women the vote in parliamentary elections?",
+      "options": [
+        "New Zealand",
+        "Australia",
+        "Finland",
+        "Norway"
+      ],
+      "correct": "A",
+      "explanation": "New Zealand enacted women's suffrage in September 1893. Australia followed federally in 1902, Finland in 1906.",
+      "source": "NZHistory (Ministry for Culture and Heritage)"
+    },
+    {
+      "difficulty": 10,
+      "category": "Geography",
+      "question": "Which West African country was known as Upper Volta until 1984?",
+      "options": [
+        "Burkina Faso",
+        "Benin",
+        "Togo",
+        "Mali"
+      ],
+      "correct": "A",
+      "explanation": "President Thomas Sankara renamed it Burkina Faso, roughly 'land of upright people'. Benin was formerly Dahomey.",
+      "source": ""
+    },
+    {
+      "difficulty": 11,
+      "category": "History",
+      "question": "At the Battle of Manzikert in 1071, the Byzantine army was defeated by which people?",
+      "options": [
+        "The Seljuk Turks",
+        "The Ottoman Turks",
+        "The Mongols",
+        "The Normans"
+      ],
+      "correct": "A",
+      "explanation": "Sultan Alp Arslan's Seljuks captured Emperor Romanos IV, opening much of Anatolia to Turkish settlement.",
+      "source": ""
+    },
+    {
+      "difficulty": 12,
+      "category": "Geography",
+      "question": "The Wallace Line, a famous boundary between Asian and Australasian wildlife, runs between which two islands?",
+      "options": [
+        "Bali and Lombok",
+        "Java and Bali",
+        "Lombok and Sumbawa",
+        "Timor and Flores"
+      ],
+      "correct": "A",
+      "explanation": "The line passes through the deep Lombok Strait, which stayed a sea barrier even when sea levels were much lower.",
+      "source": ""
+    },
+    {
+      "difficulty": 13,
+      "category": "Science",
+      "question": "Which physicist's equation led to the first theoretical prediction of antimatter?",
+      "options": [
+        "Paul Dirac",
+        "Werner Heisenberg",
+        "Erwin Schrödinger",
+        "Wolfgang Pauli"
+      ],
+      "correct": "A",
+      "explanation": "Dirac's relativistic electron equation implied an anti-electron; Carl Anderson observed the positron in 1932.",
+      "source": "NobelPrize.org"
+    },
+    {
+      "difficulty": 14,
+      "category": "Literature",
+      "question": "Which Mesopotamian high priestess is often described as the earliest author known by name?",
+      "options": [
+        "Enheduanna",
+        "Semiramis",
+        "Puabi",
+        "Kubaba"
+      ],
+      "correct": "A",
+      "explanation": "Enheduanna, daughter of Sargon of Akkad, is credited with hymns to the goddess Inanna composed around 2300 BC.",
+      "source": ""
+    },
+    {
+      "difficulty": 15,
+      "category": "History",
+      "question": "Which Byzantine historian wrote the scandalous 'Secret History' attacking Justinian and Theodora?",
+      "options": [
+        "Procopius",
+        "Agathias",
+        "Michael Psellos",
+        "Anna Komnene"
+      ],
+      "correct": "A",
+      "explanation": "Procopius of Caesarea praised Justinian in his official works but savaged the imperial couple in the Secret History.",
+      "source": "Procopius, Anekdota"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "title": "Game 5 - Summit Night",
+  "description": "Poets with many names, divided empires and a vanished Olympic sport.",
+  "questions": [
+    {
+      "difficulty": 1,
+      "category": "Science",
+      "question": "What is the largest land animal alive today?",
+      "options": [
+        "White rhinoceros",
+        "Hippopotamus",
+        "Giraffe",
+        "African bush elephant"
+      ],
+      "correct": "D",
+      "explanation": "Adult male African bush elephants commonly weigh around six tonnes. The giraffe is taller but far lighter.",
+      "source": ""
+    },
+    {
+      "difficulty": 2,
+      "category": "Culture",
+      "question": "Which keyboard instrument makes its sound with felt-covered hammers striking strings?",
+      "options": [
+        "Piano",
+        "Harpsichord",
+        "Organ",
+        "Accordion"
+      ],
+      "correct": "A",
+      "explanation": "A harpsichord plucks its strings; an organ and an accordion use moving air.",
+      "source": ""
+    },
+    {
+      "difficulty": 3,
+      "category": "Sport",
+      "question": "Which sport is played at the Wimbledon Championships?",
+      "options": [
+        "Tennis",
+        "Golf",
+        "Cricket",
+        "Rowing"
+      ],
+      "correct": "A",
+      "explanation": "Wimbledon, first held in 1877, is the oldest of the four Grand Slam tournaments.",
+      "source": "All England Lawn Tennis Club"
+    },
+    {
+      "difficulty": 4,
+      "category": "Literature",
+      "question": "Which Shakespeare play contains the speech beginning 'To be, or not to be'?",
+      "options": [
+        "Hamlet",
+        "Macbeth",
+        "Othello",
+        "King Lear"
+      ],
+      "correct": "A",
+      "explanation": "Prince Hamlet delivers the soliloquy in Act 3, Scene 1.",
+      "source": "Folger Shakespeare Library"
+    },
+    {
+      "difficulty": 5,
+      "category": "Geography",
+      "question": "Which mountain range is traditionally treated as part of the boundary between Europe and Asia?",
+      "options": [
+        "The Urals",
+        "The Alps",
+        "The Carpathians",
+        "The Zagros"
+      ],
+      "correct": "A",
+      "explanation": "The Ural Mountains run north to south through Russia and are the conventional dividing line.",
+      "source": ""
+    },
+    {
+      "difficulty": 6,
+      "category": "Science",
+      "question": "Which blood group is known as the universal donor for red blood cells?",
+      "options": [
+        "O negative",
+        "AB positive",
+        "A negative",
+        "B positive"
+      ],
+      "correct": "A",
+      "explanation": "O-negative red cells lack the A, B and RhD antigens. AB positive is the universal recipient.",
+      "source": ""
+    },
+    {
+      "difficulty": 7,
+      "category": "History",
+      "question": "Who became the first Chancellor of the German Empire in 1871?",
+      "options": [
+        "Otto von Bismarck",
+        "Wilhelm I",
+        "Paul von Hindenburg",
+        "Klemens von Metternich"
+      ],
+      "correct": "A",
+      "explanation": "Bismarck engineered unification and served as Chancellor until 1890. Wilhelm I was the Emperor.",
+      "source": ""
+    },
+    {
+      "difficulty": 8,
+      "category": "Politics",
+      "question": "On which island was Nelson Mandela held for most of his 27 years in prison?",
+      "options": [
+        "Robben Island",
+        "Saint Helena",
+        "Gorée Island",
+        "Devil's Island"
+      ],
+      "correct": "A",
+      "explanation": "Mandela spent 18 of his 27 years on Robben Island, off Cape Town.",
+      "source": "Nelson Mandela Foundation"
+    },
+    {
+      "difficulty": 9,
+      "category": "Science",
+      "question": "On which planet does a single rotation take longer than one orbit of the Sun?",
+      "options": [
+        "Venus",
+        "Mercury",
+        "Mars",
+        "Neptune"
+      ],
+      "correct": "A",
+      "explanation": "Venus takes about 243 Earth days to rotate once but only about 225 to orbit the Sun.",
+      "source": "NASA"
+    },
+    {
+      "difficulty": 10,
+      "category": "Literature",
+      "question": "Which poet wrote under 'heteronyms' including Alberto Caeiro, Ricardo Reis and Álvaro de Campos?",
+      "options": [
+        "Fernando Pessoa",
+        "Luís de Camões",
+        "José Saramago",
+        "Antonio Machado"
+      ],
+      "correct": "A",
+      "explanation": "Pessoa created fully imagined authors, each with a distinct biography and style.",
+      "source": ""
+    },
+    {
+      "difficulty": 11,
+      "category": "History",
+      "question": "Which treaty of 843 divided the Carolingian Empire among three of Charlemagne's grandsons?",
+      "options": [
+        "Treaty of Verdun",
+        "Treaty of Meerssen",
+        "Treaty of Aachen",
+        "Concordat of Worms"
+      ],
+      "correct": "A",
+      "explanation": "The Treaty of Verdun split the empire between Lothair I, Louis the German and Charles the Bald.",
+      "source": ""
+    },
+    {
+      "difficulty": 12,
+      "category": "Sport",
+      "question": "At which year's Summer Olympics was tug of war contested for the last time?",
+      "options": [
+        "1920",
+        "1900",
+        "1936",
+        "1948"
+      ],
+      "correct": "A",
+      "explanation": "Tug of war was part of the Games from 1900 to 1920; Great Britain won the final title in Antwerp.",
+      "source": "Olympics.com results archive"
+    },
+    {
+      "difficulty": 13,
+      "category": "Science",
+      "question": "Which was the first amino acid ever to be isolated, in 1806?",
+      "options": [
+        "Asparagine",
+        "Glycine",
+        "Leucine",
+        "Tyrosine"
+      ],
+      "correct": "A",
+      "explanation": "French chemists Vauquelin and Robiquet isolated asparagine from asparagus juice.",
+      "source": ""
+    },
+    {
+      "difficulty": 14,
+      "category": "Geography",
+      "question": "What is the capital of the Pacific nation of Palau?",
+      "options": [
+        "Ngerulmud",
+        "Koror",
+        "Palikir",
+        "Funafuti"
+      ],
+      "correct": "A",
+      "explanation": "The government moved from Koror to Ngerulmud in 2006. Palikir is Micronesia's capital and Funafuti is Tuvalu's.",
+      "source": ""
+    },
+    {
+      "difficulty": 15,
+      "category": "History",
+      "question": "In 1678 at the University of Padua, who became one of the first women ever awarded a doctorate, usually cited as the first PhD?",
+      "options": [
+        "Elena Cornaro Piscopia",
+        "Laura Bassi",
+        "Maria Gaetana Agnesi",
+        "Dorothea Erxleben"
+      ],
+      "correct": "A",
+      "explanation": "The Venetian scholar received a doctorate in philosophy. Laura Bassi followed in 1732.",
+      "source": "University of Padua"
+    }
+  ]
+}

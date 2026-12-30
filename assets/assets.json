@@ -1,0 +1,43 @@
+{
+  "_help": "Central asset configuration. Paths are relative to this folder. Replace a file, or point an entry at a new one, then reload the display.",
+
+  "images": {
+    "background": "images/background.jpg",
+    "logo": "images/logo.jpg",
+    "logoRound": true,
+    "lifelines": {
+      "fifty": "images/fifty_fifty.png",
+      "phone": "images/phone_a_friend.png",
+      "audience": "images/ask_the_audience.png",
+      "doubleDip": "images/double_dip.png"
+    }
+  },
+
+  "video": {
+    "intro": { "file": "video/intro_vid.mp4", "volume": 1.0 }
+  },
+
+  "_cues": "bus 'music' tracks are exclusive (a new one fades out the old). bus 'sfx' sounds are short and play on top. loopStart/loopEnd are in seconds.",
+  "cues": {
+    "lobby":           { "label": "Lobby ambience",  "file": "music/lobby.wav",           "bus": "music", "loop": true,  "volume": 0.6 },
+    "game_start":      { "label": "Game start",      "file": "audio/play.mp3",            "bus": "music", "loop": false, "volume": 1.0 },
+    "question":        { "label": "Question intro",  "file": "audio/question.mp3",        "bus": "music", "loop": true,  "volume": 1.0 },
+    "suspense":        { "label": "Suspense",        "file": "audio/suspense.mp3",        "bus": "music", "loop": true,  "volume": 0.9, "loopStart": 0.1, "loopEnd": 8.1, "fadeIn": 0.8 },
+    "final":           { "label": "Final answer",    "file": "audio/final.mp3",           "bus": "music", "loop": true,  "volume": 1.0, "loopStart": 3 },
+    "correct":         { "label": "Correct answer",  "file": "audio/correct.mp3",         "bus": "music", "loop": false, "volume": 1.0 },
+    "wrong":           { "label": "Wrong answer",    "file": "audio/wrong.mp3",           "bus": "music", "loop": false, "volume": 1.0 },
+    "phone_countdown": { "label": "Phone countdown", "file": "music/phone_countdown.wav", "bus": "music", "loop": true,  "volume": 0.9 },
+    "walk_away":       { "label": "Walk away",       "file": "music/walk_away.wav",       "bus": "music", "loop": false, "volume": 0.9 },
+    "game_over":       { "label": "Game over",       "file": "music/game_over.wav",       "bus": "music", "loop": false, "volume": 0.9 },
+    "grand_prize":     { "label": "Grand prize",     "file": "music/grand_prize.wav",     "bus": "music", "loop": false, "volume": 1.0 },
+
+    "option_reveal":   { "label": "Option reveal",   "file": "sfx/option_reveal.wav",     "bus": "sfx", "volume": 0.5 },
+    "select":          { "label": "Answer selected", "file": "sfx/select.wav",            "bus": "sfx", "volume": 0.6 },
+    "milestone":       { "label": "Milestone",       "file": "sfx/milestone.wav",         "bus": "sfx", "volume": 1.0 },
+    "lifeline":        { "label": "Lifeline",        "file": "sfx/lifeline.wav",          "bus": "sfx", "volume": 0.9 },
+    "double_dip":      { "label": "Double Dip on",   "file": "sfx/double_dip.wav",        "bus": "sfx", "volume": 0.9 },
+    "dip_miss":        { "label": "Double Dip miss", "file": "sfx/dip_miss.wav",          "bus": "sfx", "volume": 0.9 },
+    "poll_result":     { "label": "Poll result",     "file": "sfx/poll_result.wav",       "bus": "sfx", "volume": 0.9 },
+    "time_up":         { "label": "Time up",         "file": "sfx/time_up.wav",           "bus": "sfx", "volume": 0.9 }
+  }
+}

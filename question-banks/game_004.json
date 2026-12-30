@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_004",
+  "title": "General Knowledge — Game 04",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_004_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Everyday knowledge",
+      "question": "How many minutes are there in two hours?",
+      "options": [
+        "90",
+        "100",
+        "60",
+        "120"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Each hour contains 60 minutes, so two hours contain 120.",
+      "source": null
+    },
+    {
+      "id": "game_004_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Animals",
+      "question": "Which of these animals normally lays eggs?",
+      "options": [
+        "Crocodile",
+        "Dolphin",
+        "Cat",
+        "Horse"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Crocodiles reproduce by laying eggs; the other animals listed are mammals that give birth to live young.",
+      "source": null
+    },
+    {
+      "id": "game_004_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "In which country is the city of Barcelona?",
+      "options": [
+        "Portugal",
+        "France",
+        "Spain",
+        "Italy"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Barcelona is the capital of Catalonia, an autonomous community of Spain.",
+      "source": null
+    },
+    {
+      "id": "game_004_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Human biology",
+      "question": "In which part of the human body is the iris located?",
+      "options": [
+        "Tongue",
+        "Ear",
+        "Eye",
+        "Nose"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The iris is the coloured part of the eye and controls the size of the pupil.",
+      "source": null
+    },
+    {
+      "id": "game_004_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Sports",
+      "question": "In baseball, how many outs normally end a team's half-inning?",
+      "options": [
+        "Five",
+        "Three",
+        "Four",
+        "Two"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The batting team's half-inning ends after three outs.",
+      "source": null
+    },
+    {
+      "id": "game_004_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Mathematics",
+      "question": "What is the smallest prime number?",
+      "options": [
+        "3",
+        "2",
+        "0",
+        "1"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Two is the smallest integer greater than one with exactly two positive divisors.",
+      "source": null
+    },
+    {
+      "id": "game_004_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which novel by Mary Shelley tells the story of a scientist who creates a living being?",
+      "options": [
+        "Frankenstein",
+        "The Strange Case of Dr Jekyll and Mr Hyde",
+        "Dracula",
+        "The Invisible Man"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Mary Shelley's Frankenstein was first published in 1818.",
+      "source": null
+    },
+    {
+      "id": "game_004_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "Which river flows through Budapest, the capital of Hungary?",
+      "options": [
+        "Elbe",
+        "Seine",
+        "Danube",
+        "Rhine"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The Danube separates the historic districts of Buda and Pest.",
+      "source": null
+    },
+    {
+      "id": "game_004_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Canadian geography",
+      "question": "In which Canadian province is Banff National Park located?",
+      "options": [
+        "Alberta",
+        "Manitoba",
+        "British Columbia",
+        "Saskatchewan"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Banff National Park lies in the Rocky Mountains of Alberta.",
+      "source": null
+    },
+    {
+      "id": "game_004_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Economics and geography",
+      "question": "What is the official currency of South Korea?",
+      "options": [
+        "Won",
+        "Yuan",
+        "Baht",
+        "Yen"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "South Korea's currency is the South Korean won.",
+      "source": null
+    },
+    {
+      "id": "game_004_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Chemistry",
+      "question": "What is the chemical formula of ozone?",
+      "options": [
+        "O₂",
+        "CO₂",
+        "H₂O",
+        "O₃"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "An ozone molecule consists of three oxygen atoms.",
+      "source": null
+    },
+    {
+      "id": "game_004_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Economics",
+      "question": "What term describes a market with only one buyer?",
+      "options": [
+        "Oligopoly",
+        "Duopoly",
+        "Monopsony",
+        "Monopoly"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "A monopsony is a market structure dominated by a single buyer; a monopoly has a single seller.",
+      "source": null
+    },
+    {
+      "id": "game_004_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Astronomy",
+      "question": "Which is Neptune's largest moon?",
+      "options": [
+        "Nereid",
+        "Triton",
+        "Larissa",
+        "Proteus"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Triton is Neptune's largest moon and travels in a retrograde orbit.",
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "game_004_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Classical music",
+      "question": "Who composed the original piano suite Pictures at an Exhibition?",
+      "options": [
+        "Nikolai Rimsky-Korsakov",
+        "Maurice Ravel",
+        "Pyotr Ilyich Tchaikovsky",
+        "Modest Mussorgsky"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Mussorgsky wrote the piano suite in 1874. Ravel later produced a famous orchestration.",
+      "source": "https://www.tucsonsymphony.org/program-notes/mussorgsky/pictures-at-an-exhibition/"
+    },
+    {
+      "id": "game_004_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "European history",
+      "question": "Which 1721 treaty brought the Great Northern War to an end between Sweden and Russia?",
+      "options": [
+        "Treaty of Utrecht",
+        "Treaty of Nystad",
+        "Treaty of Tilsit",
+        "Treaty of Åbo"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The 1721 peace agreement at Nystad shifted power in the Baltic region toward Russia.",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Nystad"
+    }
+  ]
+}

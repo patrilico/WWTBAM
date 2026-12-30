@@ -1,0 +1,216 @@
+{
+  "title": "Game 1 - Opening Night",
+  "description": "A broad first climb: planets, painters, treaties and pioneers.",
+  "questions": [
+    {
+      "difficulty": 1,
+      "category": "Science",
+      "question": "Which planet is often called the Red Planet?",
+      "options": [
+        "Venus",
+        "Jupiter",
+        "Mercury",
+        "Mars"
+      ],
+      "correct": "D",
+      "explanation": "Iron oxide (rust) in its surface dust gives Mars its reddish colour.",
+      "source": "NASA Solar System Exploration"
+    },
+    {
+      "difficulty": 2,
+      "category": "Literature",
+      "question": "Which fictional detective lives at 221B Baker Street?",
+      "options": [
+        "Sherlock Holmes",
+        "Hercule Poirot",
+        "Philip Marlowe",
+        "Sam Spade"
+      ],
+      "correct": "A",
+      "explanation": "Arthur Conan Doyle gave Holmes and Dr Watson lodgings at 221B Baker Street in London.",
+      "source": "A. Conan Doyle, A Study in Scarlet (1887)"
+    },
+    {
+      "difficulty": 3,
+      "category": "Sport",
+      "question": "In association football, how many players from one team are on the pitch at kick-off in a full-strength side?",
+      "options": [
+        "Eleven",
+        "Nine",
+        "Thirteen",
+        "Fifteen"
+      ],
+      "correct": "A",
+      "explanation": "Each side fields eleven players, one of whom is the goalkeeper.",
+      "source": "IFAB Laws of the Game, Law 3"
+    },
+    {
+      "difficulty": 4,
+      "category": "Geography",
+      "question": "On which continent is the Atacama Desert?",
+      "options": [
+        "South America",
+        "Africa",
+        "Asia",
+        "Australia"
+      ],
+      "correct": "A",
+      "explanation": "The Atacama lies mainly in northern Chile and is one of the driest places on Earth.",
+      "source": ""
+    },
+    {
+      "difficulty": 5,
+      "category": "History",
+      "question": "Which civilisation built the mountain citadel of Machu Picchu?",
+      "options": [
+        "The Inca",
+        "The Aztecs",
+        "The Maya",
+        "The Olmecs"
+      ],
+      "correct": "A",
+      "explanation": "Machu Picchu was built by the Inca in the 15th century, in what is now Peru.",
+      "source": "UNESCO World Heritage Centre"
+    },
+    {
+      "difficulty": 6,
+      "category": "Culture",
+      "question": "Which artist painted the ceiling of the Sistine Chapel?",
+      "options": [
+        "Michelangelo",
+        "Leonardo da Vinci",
+        "Raphael",
+        "Caravaggio"
+      ],
+      "correct": "A",
+      "explanation": "Michelangelo painted the ceiling between 1508 and 1512 for Pope Julius II.",
+      "source": "Vatican Museums"
+    },
+    {
+      "difficulty": 7,
+      "category": "Science",
+      "question": "What is the most abundant gas in Earth's atmosphere?",
+      "options": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "correct": "A",
+      "explanation": "Dry air is about 78% nitrogen, 21% oxygen and under 1% argon.",
+      "source": "NASA Earth Fact Sheet"
+    },
+    {
+      "difficulty": 8,
+      "category": "Politics",
+      "question": "In which city is the seat of the International Court of Justice?",
+      "options": [
+        "The Hague",
+        "Geneva",
+        "Vienna",
+        "Brussels"
+      ],
+      "correct": "A",
+      "explanation": "The ICJ sits at the Peace Palace in The Hague. It is the only principal UN organ not based in New York.",
+      "source": "International Court of Justice"
+    },
+    {
+      "difficulty": 9,
+      "category": "Entertainment",
+      "question": "Who composed the ballet 'The Rite of Spring', whose 1913 Paris premiere caused an uproar?",
+      "options": [
+        "Igor Stravinsky",
+        "Sergei Prokofiev",
+        "Maurice Ravel",
+        "Claude Debussy"
+      ],
+      "correct": "A",
+      "explanation": "Stravinsky's score, with Nijinsky's choreography for the Ballets Russes, famously divided the first-night audience.",
+      "source": ""
+    },
+    {
+      "difficulty": 10,
+      "category": "History",
+      "question": "The 1494 Treaty of Tordesillas divided newly claimed lands between which two powers?",
+      "options": [
+        "Spain and Portugal",
+        "England and France",
+        "Spain and England",
+        "Portugal and the Netherlands"
+      ],
+      "correct": "A",
+      "explanation": "It set a north-south line in the Atlantic: lands to the west went to Castile, those to the east to Portugal.",
+      "source": "UNESCO Memory of the World"
+    },
+    {
+      "difficulty": 11,
+      "category": "Literature",
+      "question": "In Herman Melville's 'Moby-Dick', what is the name of Captain Ahab's whaling ship?",
+      "options": [
+        "The Pequod",
+        "The Essex",
+        "The Acushnet",
+        "The Rachel"
+      ],
+      "correct": "A",
+      "explanation": "Ahab commands the Pequod. The Essex was a real ship sunk by a whale, Melville sailed on the Acushnet, and the Rachel appears late in the novel.",
+      "source": "H. Melville, Moby-Dick (1851)"
+    },
+    {
+      "difficulty": 12,
+      "category": "Politics",
+      "question": "Who was the first Secretary-General of the United Nations to be formally appointed to the post?",
+      "options": [
+        "Trygve Lie",
+        "Dag Hammarskjöld",
+        "U Thant",
+        "Paul-Henri Spaak"
+      ],
+      "correct": "A",
+      "explanation": "Norway's Trygve Lie took office in 1946. Spaak was the first President of the General Assembly.",
+      "source": "United Nations"
+    },
+    {
+      "difficulty": 13,
+      "category": "Literature",
+      "question": "Who was the first woman to win the Nobel Prize in Literature?",
+      "options": [
+        "Selma Lagerlöf",
+        "Grazia Deledda",
+        "Sigrid Undset",
+        "Pearl S. Buck"
+      ],
+      "correct": "A",
+      "explanation": "The Swedish author Selma Lagerlöf won in 1909, followed by Deledda, Undset and Buck.",
+      "source": "NobelPrize.org"
+    },
+    {
+      "difficulty": 14,
+      "category": "History",
+      "question": "What is the oldest surviving printed book that carries a specific date, AD 868?",
+      "options": [
+        "The Diamond Sutra",
+        "The Jikji",
+        "The Gutenberg Bible",
+        "The Nuremberg Chronicle"
+      ],
+      "correct": "A",
+      "explanation": "This Chinese woodblock-printed Diamond Sutra, found at Dunhuang, is held by the British Library. The Jikji (1377) is the oldest surviving book printed with movable metal type.",
+      "source": "British Library"
+    },
+    {
+      "difficulty": 15,
+      "category": "Science",
+      "question": "Which was the first chemical element to be produced artificially?",
+      "options": [
+        "Technetium",
+        "Neptunium",
+        "Plutonium",
+        "Promethium"
+      ],
+      "correct": "A",
+      "explanation": "Emilio Segrè and Carlo Perrier identified technetium in 1937 in molybdenum that had been bombarded in a cyclotron. Its name comes from the Greek for 'artificial'.",
+      "source": "Royal Society of Chemistry, Periodic Table"
+    }
+  ]
+}

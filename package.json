@@ -1,0 +1,27 @@
+{
+  "name": "golden-ascent",
+  "version": "1.0.0",
+  "description": "The Golden Ascent - a LAN-hosted television-style trivia game",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "audio": "node scripts/generate-audio.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.4"
+  },
+  "devDependencies": {
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/cinzel": "^6.0.0",
+    "socket.io-client": "^4.8.4"
+  }
+}

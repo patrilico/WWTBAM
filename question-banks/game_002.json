@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_002",
+  "title": "General Knowledge — Game 02",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_002_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Games",
+      "question": "How many squares are on a standard chessboard?",
+      "options": [
+        "72",
+        "81",
+        "48",
+        "64"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The board has eight rows and eight columns: 8 × 8 = 64 squares.",
+      "source": null
+    },
+    {
+      "id": "game_002_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Nature",
+      "question": "How many legs does an adult insect normally have?",
+      "options": [
+        "Four",
+        "Six",
+        "Ten",
+        "Eight"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Insects have three pairs of legs, attached to the thorax.",
+      "source": null
+    },
+    {
+      "id": "game_002_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Fiction",
+      "question": "Which fictional detective lives at 221B Baker Street?",
+      "options": [
+        "Hercule Poirot",
+        "Miss Marple",
+        "Sherlock Holmes",
+        "Inspector Morse"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Arthur Conan Doyle's fictional detective Sherlock Holmes is associated with the address 221B Baker Street in London.",
+      "source": null
+    },
+    {
+      "id": "game_002_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "Which ocean lies between eastern Africa and western Australia?",
+      "options": [
+        "Arctic Ocean",
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Indian Ocean lies between Africa, Asia and Australia.",
+      "source": null
+    },
+    {
+      "id": "game_002_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Numbers",
+      "question": "What number is represented by the Roman numeral XL?",
+      "options": [
+        "40",
+        "60",
+        "110",
+        "90"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "X before L means subtract ten from fifty, giving forty.",
+      "source": null
+    },
+    {
+      "id": "game_002_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Languages",
+      "question": "In which country is Romansh one of the national languages?",
+      "options": [
+        "Belgium",
+        "Switzerland",
+        "Luxembourg",
+        "Austria"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Switzerland's four national languages are German, French, Italian and Romansh.",
+      "source": null
+    },
+    {
+      "id": "game_002_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Sports",
+      "question": "In which sport do European and United States teams compete for the Ryder Cup?",
+      "options": [
+        "Tennis",
+        "Golf",
+        "Rugby",
+        "Sailing"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Ryder Cup is a team golf competition between Europe and the United States.",
+      "source": null
+    },
+    {
+      "id": "game_002_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Science history",
+      "question": "Who became the first woman to receive a Nobel Prize?",
+      "options": [
+        "Marie Curie",
+        "Dorothy Hodgkin",
+        "Rosalind Franklin",
+        "Lise Meitner"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Marie Curie shared the Nobel Prize in Physics in 1903.",
+      "source": "https://www.nobelprize.org/uploads/sites/2/2025/05/Curie-1911-Nya-grundamnen.pdf"
+    },
+    {
+      "id": "game_002_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Canadian history",
+      "question": "Which Canadian territory was officially created on April 1, 1999?",
+      "options": [
+        "Labrador",
+        "Yukon",
+        "Northwest Territories",
+        "Nunavut"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Nunavut became a separate territory on April 1, 1999, formed from the eastern portion of the Northwest Territories.",
+      "source": "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/nunavut.html"
+    },
+    {
+      "id": "game_002_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Languages",
+      "question": "Which of these languages does not belong to the Indo-European language family?",
+      "options": [
+        "Finnish",
+        "Greek",
+        "Polish",
+        "Persian"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Finnish belongs to the Uralic language family; Greek, Persian and Polish are Indo-European.",
+      "source": null
+    },
+    {
+      "id": "game_002_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Physics",
+      "question": "What is the SI unit of electrical capacitance?",
+      "options": [
+        "Henry",
+        "Farad",
+        "Tesla",
+        "Weber"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Capacitance is measured in farads, named after Michael Faraday.",
+      "source": null
+    },
+    {
+      "id": "game_002_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Who wrote the novel The Master and Margarita?",
+      "options": [
+        "Mikhail Bulgakov",
+        "Nikolai Gogol",
+        "Anton Chekhov",
+        "Boris Pasternak"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Mikhail Bulgakov wrote the novel, which was first published in a censored form in the 1960s.",
+      "source": null
+    },
+    {
+      "id": "game_002_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Ancient history",
+      "question": "Which ancient city served as the capital of the Hittite Empire?",
+      "options": [
+        "Ur",
+        "Nineveh",
+        "Hattusha",
+        "Persepolis"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Hattusha was the Hittite imperial capital in central Anatolia, in present-day Türkiye.",
+      "source": "https://whc.unesco.org/en/list/377/"
+    },
+    {
+      "id": "game_002_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Physics history",
+      "question": "Which physicist formulated the exclusion principle in 1925?",
+      "options": [
+        "Enrico Fermi",
+        "Niels Bohr",
+        "Wolfgang Pauli",
+        "Werner Heisenberg"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Pauli's exclusion principle is a fundamental rule governing the quantum states occupied by identical fermions.",
+      "source": "https://www.nobelprize.org/uploads/2018/06/pauli-lecture.pdf"
+    },
+    {
+      "id": "game_002_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Opera",
+      "question": "Which composer wrote the opera The Cunning Little Vixen, premiered in Brno in 1924?",
+      "options": [
+        "Antonín Dvořák",
+        "Bedřich Smetana",
+        "Bohuslav Martinů",
+        "Leoš Janáček"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Leoš Janáček composed the opera, which explores human life and the natural world through a fox's story.",
+      "source": "https://play.operadeparis.fr/en/p/the-cunning-little-vixen"
+    }
+  ]
+}

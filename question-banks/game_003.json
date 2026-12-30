@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_003",
+  "title": "General Knowledge — Game 03",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_003_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Everyday knowledge",
+      "question": "How many wheels does a standard bicycle have?",
+      "options": [
+        "Four",
+        "One",
+        "Three",
+        "Two"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "A standard bicycle has two wheels, one at the front and one at the rear.",
+      "source": null
+    },
+    {
+      "id": "game_003_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "In which country are the Great Pyramids of Giza located?",
+      "options": [
+        "Jordan",
+        "Greece",
+        "Morocco",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The pyramids of Giza stand near Cairo, Egypt.",
+      "source": null
+    },
+    {
+      "id": "game_003_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Food and drink",
+      "question": "Which dairy product is traditionally churned from cream?",
+      "options": [
+        "Butter",
+        "Yogurt",
+        "Sour cream",
+        "Cottage cheese"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Churning cream separates the butterfat from the liquid buttermilk.",
+      "source": null
+    },
+    {
+      "id": "game_003_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "On which continent is Argentina located?",
+      "options": [
+        "South America",
+        "Europe",
+        "Africa",
+        "North America"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Argentina occupies much of the southern portion of South America.",
+      "source": null
+    },
+    {
+      "id": "game_003_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Sports",
+      "question": "At full strength in a standard NHL game, how many players from one team are on the ice, including its goaltender?",
+      "options": [
+        "Seven",
+        "Six",
+        "Eight",
+        "Five"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "An NHL team typically has five skaters and one goaltender on the ice at full strength.",
+      "source": null
+    },
+    {
+      "id": "game_003_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "What is the capital of Portugal?",
+      "options": [
+        "Madrid",
+        "Lisbon",
+        "Porto",
+        "Faro"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Lisbon is Portugal's capital and lies on the Tagus River.",
+      "source": null
+    },
+    {
+      "id": "game_003_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Chemistry",
+      "question": "Which chemical element has the symbol Ag?",
+      "options": [
+        "Argon",
+        "Aluminium",
+        "Silver",
+        "Gold"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Ag comes from the Latin word argentum, meaning silver.",
+      "source": null
+    },
+    {
+      "id": "game_003_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which novel famously begins with the words 'Call me Ishmael'?",
+      "options": [
+        "Moby-Dick",
+        "Robinson Crusoe",
+        "Treasure Island",
+        "The Old Man and the Sea"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Herman Melville's Moby-Dick begins with the narrator introducing himself as Ishmael.",
+      "source": null
+    },
+    {
+      "id": "game_003_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Canadian history",
+      "question": "Which Canadian city hosted the 1976 Summer Olympic Games?",
+      "options": [
+        "Calgary",
+        "Toronto",
+        "Montreal",
+        "Vancouver"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Montreal hosted the Summer Olympics in 1976.",
+      "source": null
+    },
+    {
+      "id": "game_003_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "Which sea separates much of the Arabian Peninsula from northeastern Africa?",
+      "options": [
+        "Black Sea",
+        "Red Sea",
+        "Arabian Sea",
+        "Caspian Sea"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Red Sea runs between northeastern Africa and the Arabian Peninsula.",
+      "source": null
+    },
+    {
+      "id": "game_003_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Philosophy",
+      "question": "Who wrote the Critique of Pure Reason?",
+      "options": [
+        "Immanuel Kant",
+        "David Hume",
+        "René Descartes",
+        "Georg Hegel"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Kant's Critique of Pure Reason first appeared in 1781 and examines the limits of human knowledge.",
+      "source": null
+    },
+    {
+      "id": "game_003_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "World history",
+      "question": "Which country was historically also known as Abyssinia?",
+      "options": [
+        "Sudan",
+        "Eritrea",
+        "Ethiopia",
+        "Somalia"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Abyssinia was a historical name commonly used for Ethiopia.",
+      "source": null
+    },
+    {
+      "id": "game_003_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Art history",
+      "question": "Which painter created the triptych The Garden of Earthly Delights?",
+      "options": [
+        "Jan van Eyck",
+        "Albrecht Dürer",
+        "Hieronymus Bosch",
+        "Pieter Bruegel the Elder"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The triptych by Hieronymus Bosch is held in Madrid's Prado Museum.",
+      "source": "https://servicios.museodelprado.es/doclinks/pdf/visita/plano/m/2025/plano_ing.pdf"
+    },
+    {
+      "id": "game_003_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Astronomy",
+      "question": "Which scientist detected the first known pulsar signals while a graduate student in 1967?",
+      "options": [
+        "Vera Rubin",
+        "Cecilia Payne-Gaposchkin",
+        "Henrietta Swan Leavitt",
+        "Jocelyn Bell Burnell"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Jocelyn Bell, later Bell Burnell, identified the periodic radio signals that led to the discovery of pulsars.",
+      "source": "https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars"
+    },
+    {
+      "id": "game_003_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "European history",
+      "question": "Which Holy Roman Emperor issued the Pragmatic Sanction of 1713?",
+      "options": [
+        "Francis I",
+        "Charles VI",
+        "Leopold I",
+        "Joseph II"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Charles VI established an indivisible Habsburg inheritance and a succession arrangement that later enabled Maria Theresa to inherit his lands.",
+      "source": "https://www.habsburger.net/en/events/pragmatic-sanction-1713"
+    }
+  ]
+}

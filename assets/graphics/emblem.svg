@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff2c2"/>
+      <stop offset=".45" stop-color="#e9b949"/>
+      <stop offset="1" stop-color="#8a5c0c"/>
+    </linearGradient>
+    <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ef4ea"/>
+      <stop offset="1" stop-color="#0b5f6b"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0" stop-color="#1a5a86"/>
+      <stop offset=".7" stop-color="#0a2147"/>
+      <stop offset="1" stop-color="#040c1f"/>
+    </radialGradient>
+  </defs>
+  <circle cx="300" cy="300" r="286" fill="none" stroke="url(#gold)" stroke-width="6"/>
+  <circle cx="300" cy="300" r="268" fill="none" stroke="url(#teal)" stroke-width="2" stroke-dasharray="3 14"/>
+  <circle cx="300" cy="300" r="246" fill="url(#core)" stroke="url(#gold)" stroke-width="3"/>
+  <!-- ascent: fifteen rising steps -->
+  <g fill="url(#teal)" opacity=".55">
+    <path d="M118 420h22v-14h-22zM143 420h22v-28h-22zM168 420h22v-42h-22zM193 420h22v-56h-22zM218 420h22v-70h-22zM243 420h22v-84h-22zM268 420h22v-98h-22zM293 420h22v-112h-22zM318 420h22v-126h-22zM343 420h22v-140h-22zM368 420h22v-154h-22zM393 420h22v-168h-22zM418 420h22v-182h-22zM443 420h22v-196h-22z"/>
+  </g>
+  <!-- summit -->
+  <path d="M300 112 452 392H148Z" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M300 112 348 200 318 190 300 222 282 190 252 200Z" fill="url(#gold)"/>
+  <path d="M300 252 352 318 300 384 248 318Z" fill="url(#gold)"/>
+  <path d="M300 252 300 384 248 318Z" fill="#fff" opacity=".22"/>
+  <path d="M148 436H452" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M196 456H404" stroke="url(#teal)" stroke-width="3"/>
+</svg>

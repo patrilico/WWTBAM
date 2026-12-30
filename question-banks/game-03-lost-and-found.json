@@ -1,0 +1,216 @@
+{
+  "title": "Game 3 - Lost and Found",
+  "description": "Hidden elements, broken pottery, ancient decrees and first arrivals.",
+  "questions": [
+    {
+      "difficulty": 1,
+      "category": "Entertainment",
+      "question": "In the film 'Toy Story', what is the name of the cowboy doll?",
+      "options": [
+        "Buzz",
+        "Rex",
+        "Slinky",
+        "Woody"
+      ],
+      "correct": "D",
+      "explanation": "Sheriff Woody is voiced by Tom Hanks in the original English-language films.",
+      "source": "Pixar, Toy Story (1995)"
+    },
+    {
+      "difficulty": 2,
+      "category": "Geography",
+      "question": "In which country are the Pyramids of Giza?",
+      "options": [
+        "Egypt",
+        "Sudan",
+        "Mexico",
+        "Peru"
+      ],
+      "correct": "A",
+      "explanation": "The Giza pyramids stand on the edge of Greater Cairo.",
+      "source": "UNESCO World Heritage Centre"
+    },
+    {
+      "difficulty": 3,
+      "category": "Science",
+      "question": "What do bees mainly collect from flowers to make honey?",
+      "options": [
+        "Nectar",
+        "Pollen",
+        "Sap",
+        "Resin"
+      ],
+      "correct": "A",
+      "explanation": "Bees turn nectar into honey. Pollen is collected mostly as a protein food.",
+      "source": ""
+    },
+    {
+      "difficulty": 4,
+      "category": "Sport",
+      "question": "How many interlocking rings appear on the Olympic flag?",
+      "options": [
+        "Five",
+        "Four",
+        "Six",
+        "Seven"
+      ],
+      "correct": "A",
+      "explanation": "The five rings represent the union of five inhabited continents.",
+      "source": "Olympic Charter"
+    },
+    {
+      "difficulty": 5,
+      "category": "History",
+      "question": "Who was the first person to walk on the Moon?",
+      "options": [
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "correct": "A",
+      "explanation": "Armstrong stepped onto the surface during Apollo 11 in July 1969, followed by Aldrin.",
+      "source": "NASA"
+    },
+    {
+      "difficulty": 6,
+      "category": "Culture",
+      "question": "In Greek myth, what remained inside Pandora's jar after all the other contents had escaped?",
+      "options": [
+        "Hope",
+        "Love",
+        "Wisdom",
+        "Fear"
+      ],
+      "correct": "A",
+      "explanation": "In Hesiod's telling, only Elpis - usually translated as Hope - stayed inside.",
+      "source": "Hesiod, Works and Days"
+    },
+    {
+      "difficulty": 7,
+      "category": "Politics",
+      "question": "How many justices make up a full bench of the Supreme Court of the United States?",
+      "options": [
+        "Nine",
+        "Seven",
+        "Eleven",
+        "Twelve"
+      ],
+      "correct": "A",
+      "explanation": "Congress has fixed the number at nine since 1869: a Chief Justice and eight Associate Justices.",
+      "source": "Supreme Court of the United States"
+    },
+    {
+      "difficulty": 8,
+      "category": "Science",
+      "question": "Which element was identified in the Sun's spectrum before it was found on Earth?",
+      "options": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Hydrogen"
+      ],
+      "correct": "A",
+      "explanation": "An unexplained yellow line seen in 1868 was attributed to a new element named after the Greek sun, helios. It was isolated on Earth in 1895.",
+      "source": "Royal Society of Chemistry"
+    },
+    {
+      "difficulty": 9,
+      "category": "Culture",
+      "question": "The Japanese art of kintsugi repairs broken pottery with lacquer mixed with or dusted with what?",
+      "options": [
+        "Powdered gold",
+        "Crushed jade",
+        "Ground pearl",
+        "Volcanic ash"
+      ],
+      "correct": "A",
+      "explanation": "Kintsugi ('golden joinery') highlights the breaks with gold, or sometimes silver or platinum.",
+      "source": ""
+    },
+    {
+      "difficulty": 10,
+      "category": "Geography",
+      "question": "Which sea is the only one with no coastline?",
+      "options": [
+        "The Sargasso Sea",
+        "The Coral Sea",
+        "The Tasman Sea",
+        "The Arabian Sea"
+      ],
+      "correct": "A",
+      "explanation": "The Sargasso Sea, in the North Atlantic, is bounded by ocean currents rather than land.",
+      "source": "NOAA Ocean Service"
+    },
+    {
+      "difficulty": 11,
+      "category": "History",
+      "question": "The decree carved on the Rosetta Stone was issued in honour of which ruler?",
+      "options": [
+        "Ptolemy V",
+        "Ramesses II",
+        "Cleopatra VII",
+        "Alexander the Great"
+      ],
+      "correct": "A",
+      "explanation": "The priestly decree of 196 BC honours Ptolemy V, written in hieroglyphic, Demotic and Greek.",
+      "source": "British Museum"
+    },
+    {
+      "difficulty": 12,
+      "category": "Geography",
+      "question": "Counting its overseas territories, which country spans the most time zones?",
+      "options": [
+        "France",
+        "Russia",
+        "The United States",
+        "The United Kingdom"
+      ],
+      "correct": "A",
+      "explanation": "France's far-flung territories give it 12 time zones (13 counting its Antarctic claim), ahead of the US and Russia.",
+      "source": ""
+    },
+    {
+      "difficulty": 13,
+      "category": "Politics",
+      "question": "In 1980, who became the first woman in the world to be democratically elected as president?",
+      "options": [
+        "Vigdís Finnbogadóttir",
+        "Sirimavo Bandaranaike",
+        "Corazon Aquino",
+        "Mary Robinson"
+      ],
+      "correct": "A",
+      "explanation": "Finnbogadóttir was elected President of Iceland in 1980 and served 16 years. Bandaranaike was earlier a prime minister, not a president.",
+      "source": ""
+    },
+    {
+      "difficulty": 14,
+      "category": "Science",
+      "question": "Which biochemist coined the word 'vitamine' in 1912?",
+      "options": [
+        "Casimir Funk",
+        "Frederick Hopkins",
+        "Christiaan Eijkman",
+        "Elmer McCollum"
+      ],
+      "correct": "A",
+      "explanation": "Funk combined 'vital' and 'amine'. The final 'e' was dropped once it was clear not all vitamins are amines.",
+      "source": ""
+    },
+    {
+      "difficulty": 15,
+      "category": "Science",
+      "question": "Which was the first spacecraft to land on another planet and transmit data back from its surface?",
+      "options": [
+        "Venera 7",
+        "Mars 3",
+        "Viking 1",
+        "Venera 4"
+      ],
+      "correct": "A",
+      "explanation": "The Soviet Venera 7 sent weak signals from the surface of Venus on 15 December 1970, almost a year before Mars 3 touched down.",
+      "source": "NASA Space Science Data Coordinated Archive"
+    }
+  ]
+}

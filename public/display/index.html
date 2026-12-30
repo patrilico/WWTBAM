@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Main Display</title>
+  <link rel="icon" href="/assets/graphics/emblem.svg">
+  <link rel="stylesheet" href="/static/shared/fonts.css">
+  <link rel="stylesheet" href="/assets/graphics/theme.css">
+  <link rel="stylesheet" href="/static/display/display.css">
+</head>
+<body data-phase="lobby" data-mood="idle">
+  <div id="backdrop">
+    <div id="studio"></div>
+    <div id="pulse"></div>
+    <div id="shade"></div>
+    <div id="tint"></div>
+    <div id="vignette"></div>
+  </div>
+
+  <svg id="defs" width="0" height="0" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-silver" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#aab2c2"/><stop offset=".55" stop-color="#eef1f7"/><stop offset=".8" stop-color="#7d869b"/><stop offset="1" stop-color="#dde2ec"/>
+      </linearGradient>
+      <linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#1c2378"/><stop offset=".5" stop-color="#0d0f45"/><stop offset="1" stop-color="#050620"/>
+      </linearGradient>
+      <linearGradient id="g-gloss" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+      </linearGradient>
+      <linearGradient id="g-gold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffe08a"/><stop offset=".5" stop-color="#f2a81d"/><stop offset="1" stop-color="#b26a00"/>
+      </linearGradient>
+      <linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#7dffb0"/><stop offset=".5" stop-color="#19b85f"/><stop offset="1" stop-color="#07693a"/>
+      </linearGradient>
+      <linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ff8290"/><stop offset=".5" stop-color="#d42339"/><stop offset="1" stop-color="#7a0a1a"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <div id="viewport">
+    <main id="stage">
+      <!-- in-game furniture -->
+      <header id="hud">
+        <img class="brand logo-art" alt="">
+        <div id="lifelines"></div>
+        <div id="status"><div id="contestant"></div><div id="bankroll"></div></div>
+      </header>
+
+      <section id="ready">
+        <div class="ready-kicker">Question <span id="readyNumber"></span></div>
+        <div class="ready-prize" id="readyPrize"></div>
+        <div class="ready-note" id="readyNote"></div>
+      </section>
+
+      <section id="questionArea">
+        <div id="sweep"></div>
+      </section>
+
+      <div id="dimmer"></div>
+      <ol id="ladder"></ol>
+
+      <section id="phonePanel" class="panel">
+        <h2>Phone a Friend</h2>
+        <div class="clock">
+          <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle id="phoneRing" class="progress" cx="60" cy="60" r="52"/></svg>
+          <span id="phoneSeconds">30</span>
+        </div>
+        <p id="phoneStatus"></p>
+      </section>
+
+      <section id="pollPanel" class="panel">
+        <h2>Ask the Audience</h2>
+        <div id="pollJoin">
+          <img id="pollQr" alt="QR code to vote">
+          <div>
+            <p class="big">Vote now</p>
+            <p id="pollUrl"></p>
+            <p><span id="pollVotes">0</span> votes in &middot; <span id="pollSeconds"></span>s</p>
+          </div>
+        </div>
+        <div id="pollChart"></div>
+        <p id="pollStatus"></p>
+      </section>
+
+      <section id="explainPanel" class="panel">
+        <h2>Did you know?</h2>
+        <p id="explainText"></p>
+        <p id="explainSource"></p>
+      </section>
+
+      <section id="milestone">
+        <div class="burst"></div>
+        <p>Milestone reached</p>
+        <strong id="milestoneAmount"></strong>
+        <p>guaranteed</p>
+      </section>
+
+      <section id="lobby" class="screen">
+        <img class="hero-logo logo-art" alt="">
+        <div class="join">
+          <figure><img id="qrControl" alt="Quizmaster QR code"><figcaption><b>Quizmaster</b><span id="urlControl"></span><em>PIN required</em></figcaption></figure>
+          <figure><img id="qrVote" alt="Audience QR code"><figcaption><b>Audience</b><span id="urlVote"></span><em>Vote from your phone</em></figcaption></figure>
+        </div>
+        <p class="hint">Extra screens: open <span id="urlDisplay"></span> on any device on this network</p>
+      </section>
+
+      <!-- shown behind the opening video, and in its place if it cannot play -->
+      <section id="intro" class="screen">
+        <img class="hero-logo logo-art" alt="">
+      </section>
+
+      <section id="end" class="screen">
+        <div class="rays"></div>
+        <img class="hero-logo logo-art" alt="">
+        <p class="end-kicker" id="endKicker"></p>
+        <h1 id="endHeadline"></h1>
+        <p class="end-sub" id="endSub"></p>
+        <strong id="endAmount"></strong>
+      </section>
+
+      <div id="flash"></div>
+      <div id="paused"><div><strong>Paused</strong><p>The show will continue shortly</p></div></div>
+    </main>
+  </div>
+
+  <canvas id="fx"></canvas>
+
+  <div id="introLayer"><video id="introVideo" playsinline preload="auto"></video></div>
+
+  <div id="gate">
+    <img class="logo-art" alt="">
+    <button id="enter" type="button">Enter the studio</button>
+    <p>Click, tap or press OK to turn on sound and full screen</p>
+    <button id="silent" type="button">Continue without sound</button>
+  </div>
+  <div id="offline">Reconnecting to the studio&hellip;</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/static/shared/common.js"></script>
+  <script src="/static/shared/audio.js"></script>
+  <script src="/static/display/fx.js"></script>
+  <script src="/static/display/display.js"></script>
+</body>
+</html>

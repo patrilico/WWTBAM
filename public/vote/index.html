@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06142b">
+  <title>Audience vote - The Golden Ascent</title>
+  <link rel="icon" href="/assets/graphics/emblem.svg">
+  <link rel="stylesheet" href="/static/shared/fonts.css">
+  <link rel="stylesheet" href="/assets/graphics/theme.css">
+  <link rel="stylesheet" href="/static/vote/vote.css">
+</head>
+<body>
+  <main>
+    <img src="/assets/graphics/emblem.svg" alt="">
+    <h1 id="title">The Golden Ascent</h1>
+    <p id="message">Connecting&hellip;</p>
+    <p id="question"></p>
+    <div id="choices"></div>
+    <p id="note" role="status"></p>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/static/shared/common.js"></script>
+  <script src="/static/vote/vote.js"></script>
+</body>
+</html>

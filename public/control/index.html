@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06142b">
+  <title>Quizmaster - The Golden Ascent</title>
+  <link rel="icon" href="/assets/graphics/emblem.svg">
+  <link rel="stylesheet" href="/static/shared/fonts.css">
+  <link rel="stylesheet" href="/assets/graphics/theme.css">
+  <link rel="stylesheet" href="/static/control/control.css">
+</head>
+<body>
+  <form id="login" hidden>
+    <img src="/assets/graphics/emblem.svg" alt="">
+    <h1>Quizmaster</h1>
+    <p>Enter the 6-digit PIN shown in the server window.</p>
+    <input id="pin" inputmode="numeric" autocomplete="off" maxlength="32" placeholder="PIN" aria-label="Host PIN">
+    <p id="loginError" role="alert"></p>
+    <button class="btn gold" type="submit">Unlock</button>
+  </form>
+
+  <div id="panel" hidden>
+    <header>
+      <div class="head-row">
+        <div>
+          <div id="phaseLabel">Lobby</div>
+          <div id="moneyLabel"></div>
+        </div>
+        <button id="pauseBtn" class="btn small" type="button">Pause</button>
+      </div>
+      <div id="presence"></div>
+      <nav>
+        <button type="button" data-tab="game" class="active">Game</button>
+        <button type="button" data-tab="sound">Sound</button>
+        <button type="button" data-tab="setup">Setup</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- GAME -->
+      <section id="tab-game">
+        <div id="notes" class="notice" hidden></div>
+
+        <div id="idleCard" class="card">
+          <h2 id="idleTitle"></h2>
+          <p id="idleText"></p>
+        </div>
+
+        <div id="questionCard" class="card" hidden>
+          <div class="meta">
+            <span id="qMeta"></span>
+            <label class="switch"><input id="hideAnswer" type="checkbox"> Hide answer</label>
+          </div>
+          <p id="qText"></p>
+          <p id="qVisibility" class="muted"></p>
+          <div id="answers"></div>
+          <div id="answerNotes">
+            <p class="correct-line">Correct answer: <strong id="correctLine"></strong></p>
+            <p id="qExplanation"></p>
+            <p id="qSource" class="muted"></p>
+          </div>
+          <div class="row">
+            <button class="btn" type="button" data-act="revealAll" data-can="revealAll">Show all 4</button>
+            <button class="btn" type="button" data-act="clearSelection" data-can="clearSelection">Clear choice</button>
+            <button class="btn" type="button" data-act="unlock" data-can="unlock">Unlock</button>
+            <button class="btn" type="button" data-act="swapQuestion" data-can="swapQuestion">Swap question</button>
+            <button id="ladderBtn" class="btn" type="button" data-can="toggleLadder">Show ladder</button>
+            <button id="explainBtn" class="btn" type="button" data-can="showExplanation">Explanation on screen</button>
+          </div>
+        </div>
+
+        <div id="endCard" class="card" hidden>
+          <h2>After the game</h2>
+          <div class="row">
+            <button class="btn" type="button" data-act="revealAnswer" data-can="revealAnswer">Reveal the answer</button>
+            <button id="endViewBtn" class="btn" type="button">Show final question</button>
+            <button class="btn" type="button" data-act="restart" data-can="restart" data-confirm="Replay the same questions from the start?">Replay this set</button>
+          </div>
+        </div>
+
+        <div id="lifelineCard" class="card">
+          <h2>Lifelines</h2>
+          <div class="row thirds">
+            <button class="btn lifeline" type="button" data-lifeline="fifty">50:50</button>
+            <button class="btn lifeline" type="button" data-lifeline="phone">Phone a Friend</button>
+            <button class="btn lifeline" type="button" data-lifeline="audience">Ask the Audience</button>
+            <button class="btn lifeline" type="button" data-lifeline="doubleDip">Double Dip</button>
+          </div>
+          <p id="dipInfo" class="notice" hidden></p>
+          <label class="field">Audience poll type
+            <select id="pollMode">
+              <option value="simulated">Simulated studio audience</option>
+              <option value="live">Real votes from phones</option>
+            </select>
+          </label>
+          <div id="overlayBox" hidden>
+            <p id="overlayInfo"></p>
+            <div class="row">
+              <button class="btn gold" type="button" data-act="phoneStart" data-can="phoneStart">Start 30s clock</button>
+              <button class="btn" type="button" data-act="phoneStop" data-can="phoneStop">Stop clock</button>
+              <button class="btn gold" type="button" data-act="closeVoting" data-can="closeVoting">Close voting</button>
+              <button class="btn" type="button" data-act="simulatePoll" data-can="simulatePoll">Simulate instead</button>
+              <button class="btn" type="button" data-act="dismissOverlay" data-can="dismissOverlay">Remove from screen</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Audio on the main display</h2>
+          <p id="nowPlaying" class="muted"></p>
+          <div class="row thirds">
+            <button id="audioToggle" class="btn" type="button">Pause</button>
+            <button id="audioStop" class="btn" type="button" data-audio="stop">Stop</button>
+            <button id="audioSkip" class="btn" type="button" data-audio="skip">Skip</button>
+          </div>
+          <label class="slider">Volume <input type="range" min="0" max="100" data-volume="master"></label>
+        </div>
+
+        <button id="walkBtn" class="btn danger wide" type="button">Contestant walks away</button>
+      </section>
+
+      <!-- SOUND -->
+      <section id="tab-sound" hidden>
+        <div class="card">
+          <h2>Volume</h2>
+          <label class="slider">Master <input type="range" min="0" max="100" data-volume="master"></label>
+          <label class="slider">Music <input type="range" min="0" max="100" data-volume="music"></label>
+          <label class="slider">Effects <input type="range" min="0" max="100" data-volume="sfx"></label>
+          <div class="row">
+            <button id="muteBtn" class="btn" type="button">Mute</button>
+            <button id="animBtn" class="btn" type="button">Animations: on</button>
+          </div>
+          <p class="muted">Sound plays on the main display. Press "Enter the studio" there once to allow audio.</p>
+        </div>
+        <div class="card">
+          <h2>Music</h2>
+          <div id="musicBoard" class="row"></div>
+          <h2>Effects</h2>
+          <div id="sfxBoard" class="row"></div>
+        </div>
+      </section>
+
+      <!-- SETUP -->
+      <section id="tab-setup" hidden>
+        <form id="startForm" class="card">
+          <h2>New game</h2>
+          <label class="field">Contestant name
+            <input id="contestantInput" maxlength="40" autocomplete="off" placeholder="Optional">
+          </label>
+          <label class="field">Question bank
+            <select id="bankSelect"></select>
+          </label>
+          <p id="bankInfo" class="muted"></p>
+          <label class="switch"><input id="avoidRepeats" type="checkbox" checked> Avoid repeated questions in Smart Mix and swaps</label>
+          <button class="btn gold wide" type="submit">Start the game</button>
+          <p id="startHint" class="muted"></p>
+        </form>
+
+        <div class="card">
+          <h2>Current game</h2>
+          <div class="row">
+            <button class="btn" type="button" data-act="restart" data-can="restart" data-confirm="Restart this set of questions from question 1?">Restart</button>
+            <button class="btn danger" type="button" data-act="reset" data-can="reset" data-confirm="End this game and return to the lobby?">Reset to lobby</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2>Add questions</h2>
+          <label class="field">Import a JSON or CSV file
+            <input id="importFile" type="file" accept=".json,.csv,application/json,text/csv">
+          </label>
+          <label class="field">Open Trivia Database (needs internet)
+            <select id="tdbCategory">
+              <option value="">Any category</option>
+              <option value="9">General knowledge</option>
+              <option value="23">History</option>
+              <option value="22">Geography</option>
+              <option value="24">Politics</option>
+              <option value="17">Science and nature</option>
+              <option value="10">Books</option>
+              <option value="25">Art</option>
+              <option value="11">Film</option>
+              <option value="12">Music</option>
+              <option value="21">Sports</option>
+            </select>
+          </label>
+          <button id="tdbBtn" class="btn wide" type="button">Download 15 questions</button>
+          <p class="muted">Open Trivia DB questions are community written, licensed CC BY-SA 4.0 and credited in the saved bank. Preview them before a live show.</p>
+          <p id="status" class="notice" hidden></p>
+          <div class="row">
+            <button id="reloadBtn" class="btn" type="button">Reload banks</button>
+            <button id="historyBtn" class="btn" type="button">Reset played history</button>
+          </div>
+          <ul id="problems" class="muted"></ul>
+        </div>
+
+        <div class="card">
+          <h2>Connect devices</h2>
+          <p class="muted">Use the same Wi-Fi network as this computer.</p>
+          <p>Main display: <span id="urlDisplay" class="url"></span></p>
+          <p>Audience voting: <span id="urlVote" class="url"></span></p>
+          <p>Quizmaster: <span id="urlControl" class="url"></span></p>
+          <div class="qr-row">
+            <figure><img src="/api/qr/display" alt="Display QR code"><figcaption>Display</figcaption></figure>
+            <figure><img src="/api/qr/vote" alt="Voting QR code"><figcaption>Audience</figcaption></figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <button id="funBtn" type="button" data-act="continueForFun" data-confirm="Keep playing for fun? Nothing more can be won; the banked prize stays as it is." hidden>Keep playing for fun</button>
+      <button id="primary" type="button">Connecting&hellip;</button>
+    </footer>
+  </div>
+
+  <div id="toast" role="status"></div>
+  <div id="offline">Reconnecting&hellip;</div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/static/shared/common.js"></script>
+  <script src="/static/control/control.js"></script>
+</body>
+</html>

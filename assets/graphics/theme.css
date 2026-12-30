@@ -1,0 +1,22 @@
+/* Palette and type. Edit this file to re-skin every screen. */
+:root {
+  --bg-0: #02060f;
+  --bg-1: #06142b;
+  --bg-2: #0b2648;
+  --teal: #19c8c2;
+  --teal-bright: #7ef4ea;
+  --teal-deep: #0b5f6b;
+  --gold: #e9b949;
+  --gold-bright: #ffe39a;
+  --gold-deep: #9a6b14;
+  --ink: #f4f8ff;
+  --ink-dim: #9fb4d4;
+  --selected: #f5a623;
+  --locked: #ff7a1a;
+  --correct: #1fbf6b;
+  --wrong: #e0364b;
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Barlow', 'Segoe UI', Arial, sans-serif;
+  --font-condensed: 'Barlow Condensed', 'Barlow', 'Arial Narrow', Arial, sans-serif;
+}

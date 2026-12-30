@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="sky" cx=".5" cy=".36" r=".75">
+      <stop offset="0" stop-color="#103a66"/>
+      <stop offset=".45" stop-color="#081d3c"/>
+      <stop offset="1" stop-color="#01040c"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c3455" stop-opacity="0"/>
+      <stop offset="1" stop-color="#020814"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop offset="0" stop-color="#19c8c2" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#19c8c2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- studio back wall: light columns -->
+  <g stroke="#2a7fa8" stroke-opacity=".16" stroke-width="3">
+    <path d="M80 0V760M200 0V720M320 0V690M440 0V665M1480 0V665M1600 0V690M1720 0V720M1840 0V760"/>
+  </g>
+  <g fill="none" stroke="#19c8c2" stroke-opacity=".12" stroke-width="2">
+    <circle cx="960" cy="390" r="330"/>
+    <circle cx="960" cy="390" r="460"/>
+    <circle cx="960" cy="390" r="610"/>
+    <circle cx="960" cy="390" r="780" stroke-dasharray="4 22"/>
+  </g>
+  <rect y="700" width="1920" height="380" fill="url(#floor)"/>
+  <ellipse cx="960" cy="930" rx="820" ry="230" fill="url(#pool)"/>
+  <g fill="none" stroke="#e9b949" stroke-opacity=".22" stroke-width="2.5">
+    <ellipse cx="960" cy="940" rx="300" ry="64"/>
+    <ellipse cx="960" cy="940" rx="540" ry="118"/>
+    <ellipse cx="960" cy="940" rx="800" ry="180"/>
+    <ellipse cx="960" cy="940" rx="1100" ry="256"/>
+  </g>
+  <g stroke="#19c8c2" stroke-opacity=".1" stroke-width="2">
+    <path d="M960 760 0 1080M960 760 360 1080M960 760 720 1080M960 760 1200 1080M960 760 1560 1080M960 760 1920 1080"/>
+  </g>
+</svg>

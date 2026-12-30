@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_005",
+  "title": "General Knowledge — Game 05",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_005_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Calendar",
+      "question": "How many months of the year have exactly 31 days?",
+      "options": [
+        "Five",
+        "Eight",
+        "Six",
+        "Seven"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "January, March, May, July, August, October and December each have 31 days.",
+      "source": null
+    },
+    {
+      "id": "game_005_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Science",
+      "question": "At standard atmospheric pressure, at what temperature does pure water freeze on the Celsius scale?",
+      "options": [
+        "100°C",
+        "10°C",
+        "0°C",
+        "32°C"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Pure water freezes at approximately zero degrees Celsius at standard pressure.",
+      "source": null
+    },
+    {
+      "id": "game_005_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Sports history",
+      "question": "Which city hosted the first modern Olympic Games in 1896?",
+      "options": [
+        "Athens",
+        "Rome",
+        "London",
+        "Paris"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The first modern Olympic Games took place in Athens in 1896.",
+      "source": null
+    },
+    {
+      "id": "game_005_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Music",
+      "question": "Which of these instruments typically has six strings?",
+      "options": [
+        "Cello",
+        "Viola",
+        "Guitar",
+        "Violin"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "A standard guitar has six strings, while the other instruments normally have four.",
+      "source": null
+    },
+    {
+      "id": "game_005_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Science",
+      "question": "Which instrument is used to measure atmospheric pressure?",
+      "options": [
+        "Hygrometer",
+        "Barometer",
+        "Thermometer",
+        "Anemometer"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "A barometer measures air pressure; it is often used to help forecast weather.",
+      "source": null
+    },
+    {
+      "id": "game_005_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Earth science",
+      "question": "Which gas makes up the largest proportion of Earth's atmosphere?",
+      "options": [
+        "Argon",
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Nitrogen accounts for about 78 percent of Earth's dry atmosphere.",
+      "source": null
+    },
+    {
+      "id": "game_005_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Canadian politics",
+      "question": "Who was Canada's first prime minister?",
+      "options": [
+        "Wilfrid Laurier",
+        "John A. Macdonald",
+        "George-Étienne Cartier",
+        "Alexander Mackenzie"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "John A. Macdonald became prime minister when Canada entered Confederation in 1867.",
+      "source": null
+    },
+    {
+      "id": "game_005_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Which capital city lies partly on the Danish island of Zealand?",
+      "options": [
+        "Stockholm",
+        "Helsinki",
+        "Copenhagen",
+        "Oslo"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Copenhagen is located mainly on Zealand and extends onto the neighbouring island of Amager.",
+      "source": null
+    },
+    {
+      "id": "game_005_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which author created the fictional submarine commander Captain Nemo?",
+      "options": [
+        "H. G. Wells",
+        "Robert Louis Stevenson",
+        "Alexandre Dumas",
+        "Jules Verne"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Jules Verne introduced Captain Nemo in Twenty Thousand Leagues Under the Seas.",
+      "source": null
+    },
+    {
+      "id": "game_005_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Ancient history",
+      "question": "Which civilization established the ancient Mesopotamian city of Ur as a major city-state?",
+      "options": [
+        "Etruscans",
+        "Sumerians",
+        "Minoans",
+        "Phoenicians"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Ur was one of the principal cities of ancient Sumer in southern Mesopotamia.",
+      "source": null
+    },
+    {
+      "id": "game_005_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Chemistry",
+      "question": "Which element has atomic number 26?",
+      "options": [
+        "Iron",
+        "Nickel",
+        "Manganese",
+        "Cobalt"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Iron has 26 protons and the chemical symbol Fe.",
+      "source": null
+    },
+    {
+      "id": "game_005_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Political philosophy",
+      "question": "Who wrote Leviathan, first published in 1651?",
+      "options": [
+        "John Locke",
+        "Montesquieu",
+        "Thomas Hobbes",
+        "Jean-Jacques Rousseau"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Thomas Hobbes's Leviathan discusses political authority and the nature of the social contract.",
+      "source": null
+    },
+    {
+      "id": "game_005_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Art history",
+      "question": "Which sculptor is credited with the Baroque marble sculpture Apollo and Daphne in Rome's Borghese Gallery?",
+      "options": [
+        "Gian Lorenzo Bernini",
+        "Antonio Canova",
+        "Donatello",
+        "Michelangelo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Bernini's sculpture portrays Daphne in the midst of her transformation into a laurel tree.",
+      "source": "https://borghese.gallery/collection/sculpture/apollo-and-daphne.html"
+    },
+    {
+      "id": "game_005_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Geology",
+      "question": "What is the name of the boundary between Earth's crust and its mantle?",
+      "options": [
+        "Gutenberg discontinuity",
+        "Mohorovičić discontinuity",
+        "Curie boundary",
+        "Lehmann discontinuity"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Mohorovičić discontinuity, or Moho, marks the boundary between the crust and the mantle.",
+      "source": "https://www.usgs.gov/publications/seismic-velocity-structure-continental-lithosphere-controlled-source-data"
+    },
+    {
+      "id": "game_005_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Physics history",
+      "question": "Who shared the 1933 Nobel Prize in Physics with Erwin Schrödinger?",
+      "options": [
+        "Paul Dirac",
+        "Louis de Broglie",
+        "Werner Heisenberg",
+        "Max Born"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Paul Dirac and Erwin Schrödinger received the 1933 prize for discoveries related to atomic theory.",
+      "source": "https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2008.pdf"
+    }
+  ]
+}

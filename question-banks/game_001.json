@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_001",
+  "title": "General Knowledge — Game 01",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_001_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Everyday knowledge",
+      "question": "How many days are in a leap year?",
+      "options": [
+        "364",
+        "365",
+        "367",
+        "366"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "A leap year has an extra day in February, giving it 366 days.",
+      "source": null
+    },
+    {
+      "id": "game_001_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Food and drink",
+      "question": "What is the main ingredient in traditional guacamole?",
+      "options": [
+        "Avocado",
+        "Cucumber",
+        "Green pepper",
+        "Spinach"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Traditional guacamole is made primarily from mashed avocado.",
+      "source": null
+    },
+    {
+      "id": "game_001_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Science",
+      "question": "Which planet is famous for its particularly prominent rings made of ice and rock?",
+      "options": [
+        "Mars",
+        "Venus",
+        "Mercury",
+        "Saturn"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Saturn has a spectacular ring system, composed largely of ice particles with some rocky material.",
+      "source": null
+    },
+    {
+      "id": "game_001_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "What is the capital city of Canada?",
+      "options": [
+        "Montreal",
+        "Ottawa",
+        "Quebec City",
+        "Toronto"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Ottawa is Canada's federal capital.",
+      "source": null
+    },
+    {
+      "id": "game_001_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Sports",
+      "question": "In which sport is a score of 40–40 called deuce?",
+      "options": [
+        "Volleyball",
+        "Squash",
+        "Tennis",
+        "Badminton"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "In tennis, deuce is first reached at 40–40 and may occur again later in the same game.",
+      "source": null
+    },
+    {
+      "id": "game_001_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "In which country is the ancient site of Machu Picchu located?",
+      "options": [
+        "Peru",
+        "Bolivia",
+        "Ecuador",
+        "Mexico"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Inca site of Machu Picchu is in the Andes of Peru.",
+      "source": null
+    },
+    {
+      "id": "game_001_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Human biology",
+      "question": "Which organ produces the hormone insulin?",
+      "options": [
+        "Kidney",
+        "Spleen",
+        "Liver",
+        "Pancreas"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Beta cells in the pancreas produce insulin, which helps regulate blood glucose.",
+      "source": null
+    },
+    {
+      "id": "game_001_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Canadian history",
+      "question": "Which present-day Canadian province joined Confederation in 1949?",
+      "options": [
+        "British Columbia",
+        "Newfoundland and Labrador",
+        "Prince Edward Island",
+        "Saskatchewan"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Newfoundland joined Confederation on March 31, 1949; its official name became Newfoundland and Labrador in 2001.",
+      "source": "https://www.canada.ca/en/canadian-heritage/services/provincial-territorial-symbols-canada/newfoundland-and-labrador.html"
+    },
+    {
+      "id": "game_001_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Who wrote the novel Pride and Prejudice?",
+      "options": [
+        "Charlotte Brontë",
+        "Mary Shelley",
+        "Jane Austen",
+        "George Eliot"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Jane Austen's novel was first published in 1813.",
+      "source": null
+    },
+    {
+      "id": "game_001_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "Which strait connects the Black Sea with the Sea of Marmara?",
+      "options": [
+        "Strait of Gibraltar",
+        "Dardanelles",
+        "Bosporus",
+        "Strait of Hormuz"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The Bosporus passes through Istanbul and links the Black Sea to the Sea of Marmara.",
+      "source": null
+    },
+    {
+      "id": "game_001_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Classical music",
+      "question": "Which composer wrote the orchestral suite The Planets?",
+      "options": [
+        "Edward Elgar",
+        "Ralph Vaughan Williams",
+        "Benjamin Britten",
+        "Gustav Holst"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Gustav Holst composed the seven-movement orchestral suite The Planets.",
+      "source": null
+    },
+    {
+      "id": "game_001_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Politics and history",
+      "question": "Which treaty, signed in 1957, established the European Economic Community?",
+      "options": [
+        "Treaty of Rome",
+        "Treaty of Nice",
+        "Treaty of Lisbon",
+        "Treaty of Maastricht"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The EEC treaty was signed in Rome on March 25, 1957, by six founding countries.",
+      "source": "https://www.europarl.europa.eu/about-parliament/en/in-the-past/the-parliament-and-the-treaties/treaty-of-rome"
+    },
+    {
+      "id": "game_001_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Astronomy",
+      "question": "Which moon of Jupiter is known to generate its own intrinsic magnetic field?",
+      "options": [
+        "Europa",
+        "Ganymede",
+        "Io",
+        "Callisto"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Ganymede is the only moon known to have its own internally generated magnetic field.",
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/"
+    },
+    {
+      "id": "game_001_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Art history",
+      "question": "Who painted The Ambassadors, the 1533 portrait famous for its distorted skull?",
+      "options": [
+        "Titian",
+        "Pieter Bruegel the Elder",
+        "Hans Holbein the Younger",
+        "Albrecht Dürer"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Hans Holbein the Younger painted the double portrait, which contains an anamorphic skull.",
+      "source": "https://www.nationalgallery.org.uk/audio/audio-descriptions/hans-holbein-the-younger-s-the-ambassadors"
+    },
+    {
+      "id": "game_001_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "European history",
+      "question": "In which two cities were the principal 1648 Peace of Westphalia treaties negotiated?",
+      "options": [
+        "Utrecht and The Hague",
+        "Münster and Osnabrück",
+        "Augsburg and Nuremberg",
+        "Vienna and Prague"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Westphalian negotiations took place in Münster and Osnabrück, leading to settlements that ended the Thirty Years' War.",
+      "source": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/europe-in-1648-the-peace-of-westphalia"
+    }
+  ]
+}

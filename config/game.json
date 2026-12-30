@@ -1,0 +1,28 @@
+{
+  "title": "The Golden Ascent",
+  "tagline": "Fifteen questions. One summit. One million dollars.",
+  "currency": "$",
+  "port": 3000,
+  "publicHost": "",
+  "hostPin": "",
+  "trustLocalhost": true,
+
+  "prizes": [100, 200, 300, 500, 1000, 2000, 4000, 8000, 16000, 32000, 64000, 125000, 250000, 500000, 1000000],
+  "milestones": [5, 10],
+
+  "lifelines": {
+    "fifty": { "enabled": true, "label": "50:50" },
+    "phone": { "enabled": true, "label": "Phone a Friend", "seconds": 30 },
+    "audience": { "enabled": true, "label": "Ask the Audience", "voteSeconds": 30, "defaultMode": "simulated" },
+    "doubleDip": { "enabled": true, "label": "Double Dip" }
+  },
+
+  "timing": {
+    "introSeconds": 45,
+    "revealDelayMs": { "low": 800, "medium": 1800, "high": 3200 },
+    "simulatedPollMs": 3500,
+    "victoryDelayMs": 3500
+  },
+
+  "shuffleOptions": true
+}
