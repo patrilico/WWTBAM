@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_010",
+  "title": "General Knowledge — Game 10",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_010_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "Which European capital is located on the River Tiber?",
+      "options": [
+        "Madrid",
+        "Lisbon",
+        "Athens",
+        "Rome"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Tiber flows through Rome and empties into the Mediterranean Sea.",
+      "source": null
+    },
+    {
+      "id": "game_010_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "Which author wrote both Matilda and The BFG?",
+      "options": [
+        "Enid Blyton",
+        "Lewis Carroll",
+        "Roald Dahl",
+        "J. M. Barrie"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Roald Dahl wrote both children's novels, published in 1988 and 1982 respectively.",
+      "source": null
+    },
+    {
+      "id": "game_010_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "The island of Bali belongs to which country?",
+      "options": [
+        "Thailand",
+        "Indonesia",
+        "Malaysia",
+        "Philippines"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Bali is an Indonesian island situated between Java and Lombok.",
+      "source": null
+    },
+    {
+      "id": "game_010_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Art",
+      "question": "Which artist painted the famous series of paintings known as Water Lilies?",
+      "options": [
+        "Claude Monet",
+        "Pierre-Auguste Renoir",
+        "Camille Pissarro",
+        "Edgar Degas"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Monet painted numerous studies of the water lilies in his garden at Giverny.",
+      "source": null
+    },
+    {
+      "id": "game_010_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "World culture",
+      "question": "Which country's national flag features a green cedar tree?",
+      "options": [
+        "Morocco",
+        "Cyprus",
+        "Lebanon",
+        "Jordan"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The cedar of Lebanon is depicted in green in the centre of the Lebanese flag.",
+      "source": null
+    },
+    {
+      "id": "game_010_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "General knowledge",
+      "question": "Which of these animals is not a member of the cat family?",
+      "options": [
+        "Lynx",
+        "Hyena",
+        "Leopard",
+        "Cougar"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Hyenas belong to the family Hyaenidae, while the three other animals are members of Felidae.",
+      "source": null
+    },
+    {
+      "id": "game_010_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Which of these rivers flows through the Iraqi capital of Baghdad?",
+      "options": [
+        "Jordan",
+        "Nile",
+        "Tigris",
+        "Euphrates"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Baghdad was built on both sides of the Tigris River.",
+      "source": null
+    },
+    {
+      "id": "game_010_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Who narrates most of F. Scott Fitzgerald's novel The Great Gatsby?",
+      "options": [
+        "Jay Gatsby",
+        "Nick Carraway",
+        "George Wilson",
+        "Tom Buchanan"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Nick Carraway recounts the events of the novel from his perspective.",
+      "source": null
+    },
+    {
+      "id": "game_010_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Modern history",
+      "question": "Which of these events happened first?",
+      "options": [
+        "Election of Bill Clinton as president",
+        "Reunification of Germany",
+        "Dissolution of the Soviet Union",
+        "Fall of the Berlin Wall"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Berlin Wall opened in November 1989. Germany reunified in 1990, the Soviet Union dissolved in 1991, and Bill Clinton was elected in 1992.",
+      "source": null
+    },
+    {
+      "id": "game_010_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Film and literature",
+      "question": "Which science-fiction film was adapted from Philip K. Dick's novel Do Androids Dream of Electric Sheep?",
+      "options": [
+        "Total Recall",
+        "Blade Runner",
+        "The Matrix",
+        "Minority Report"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Ridley Scott's Blade Runner was adapted from Dick's 1968 novel. Minority Report and Total Recall were based on different works by Dick.",
+      "source": "https://www.bfi.org.uk/features/blade-runner"
+    },
+    {
+      "id": "game_010_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Art",
+      "question": "Which Dutch artist painted the celebrated group portrait The Night Watch?",
+      "options": [
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Frans Hals",
+        "Jan Steen"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Rembrandt completed the large militia company portrait in 1642.",
+      "source": "https://www.rijksmuseum.nl/en/collection/object/The-Night-Watch-Militia-Company-of-District-II-under-the-Command-of-Captain-Frans-Banninck-Cocq--3137deb45cd7765f9a76084a16c99544?slug=rembrandt-van-rijn"
+    },
+    {
+      "id": "game_010_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Geography and history",
+      "question": "Which African country's capital was named after a president of the United States?",
+      "options": [
+        "Ghana",
+        "Sierra Leone",
+        "Liberia",
+        "Senegal"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Liberia's capital, Monrovia, was named after James Monroe, the fifth U.S. president.",
+      "source": "https://monrovia.gov.lr/index.php/about/"
+    },
+    {
+      "id": "game_010_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Who wrote the bestselling mystery novel The Name of the Rose, set in a medieval monastery?",
+      "options": [
+        "Umberto Eco",
+        "José Saramago",
+        "Gabriel García Márquez",
+        "Italo Calvino"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Italian writer Umberto Eco wrote The Name of the Rose, first published in 1980.",
+      "source": "https://www.penguinrandomhouse.com/books/44869/the-name-of-the-rose-by-umberto-eco-translated-by-william-weaver-introduction-by-david-lodge/"
+    },
+    {
+      "id": "game_010_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "World geography",
+      "question": "Which of these countries has coastlines on both the Baltic Sea and the North Sea?",
+      "options": [
+        "Finland",
+        "Poland",
+        "Estonia",
+        "Denmark"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Denmark has a western coast on the North Sea and eastern waters that form part of the Baltic Sea.",
+      "source": null
+    },
+    {
+      "id": "game_010_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Although Franz Kafka was born in Prague, in which language did he primarily write his literary works?",
+      "options": [
+        "German",
+        "French",
+        "Yiddish",
+        "Czech"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Kafka was a German-language writer who grew up in the multilingual city of Prague.",
+      "source": "https://kafkamuseum.cz/en/timeline"
+    }
+  ]
+}

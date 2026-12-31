@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_009",
+  "title": "General Knowledge — Game 09",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_009_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "How many sides does a hexagon have?",
+      "options": [
+        "Five",
+        "Eight",
+        "Seven",
+        "Six"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "A hexagon is a polygon with six sides.",
+      "source": null
+    },
+    {
+      "id": "game_009_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "Which fictional character's nose grows when he tells a lie?",
+      "options": [
+        "Puss in Boots",
+        "Aladdin",
+        "Pinocchio",
+        "Peter Pan"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Pinocchio is a wooden puppet whose growing nose is associated with lying.",
+      "source": null
+    },
+    {
+      "id": "game_009_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "Tokyo is the capital of which country?",
+      "options": [
+        "South Korea",
+        "Thailand",
+        "Japan",
+        "China"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Tokyo is Japan's capital.",
+      "source": null
+    },
+    {
+      "id": "game_009_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "Which holiday is traditionally celebrated on December 25 in Canada?",
+      "options": [
+        "Halloween",
+        "Christmas",
+        "Valentine's Day",
+        "Easter"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Christmas Day is celebrated on December 25 in Canada.",
+      "source": null
+    },
+    {
+      "id": "game_009_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "General trivia",
+      "question": "Which board game uses lettered tiles with individual point values?",
+      "options": [
+        "Scrabble",
+        "Monopoly",
+        "Backgammon",
+        "Checkers"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Scrabble players form interlocking words and score points based on their letter tiles.",
+      "source": null
+    },
+    {
+      "id": "game_009_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Wellington is the capital of which country?",
+      "options": [
+        "Australia",
+        "Ireland",
+        "South Africa",
+        "New Zealand"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Wellington is on the southern tip of New Zealand's North Island.",
+      "source": null
+    },
+    {
+      "id": "game_009_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Art and landmarks",
+      "question": "Which famous statue overlooks Rio de Janeiro from Mount Corcovado?",
+      "options": [
+        "Christ the Redeemer",
+        "The Thinker",
+        "David",
+        "Statue of Liberty"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Christ the Redeemer stands at the summit of Corcovado in Rio de Janeiro.",
+      "source": null
+    },
+    {
+      "id": "game_009_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which author created the character Peter Pan?",
+      "options": [
+        "J. M. Barrie",
+        "Rudyard Kipling",
+        "Roald Dahl",
+        "Lewis Carroll"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Scottish writer J. M. Barrie created Peter Pan, the boy who never grows up.",
+      "source": null
+    },
+    {
+      "id": "game_009_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Culture",
+      "question": "Flamenco music and dance are traditionally associated with which country?",
+      "options": [
+        "Greece",
+        "Portugal",
+        "Spain",
+        "Italy"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Flamenco originated in the cultural traditions of Andalusia in southern Spain.",
+      "source": null
+    },
+    {
+      "id": "game_009_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "In which country is the famous temple complex of Angkor Wat?",
+      "options": [
+        "Indonesia",
+        "Cambodia",
+        "Vietnam",
+        "Thailand"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Angkor Wat is near Siem Reap in Cambodia.",
+      "source": null
+    },
+    {
+      "id": "game_009_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Art history",
+      "question": "Which Renaissance artist painted The Birth of Venus?",
+      "options": [
+        "Sandro Botticelli",
+        "Raphael",
+        "Leonardo da Vinci",
+        "Titian"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Botticelli's celebrated painting depicts the arrival of Venus on the shore.",
+      "source": null
+    },
+    {
+      "id": "game_009_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Who wrote The Picture of Dorian Gray?",
+      "options": [
+        "Robert Louis Stevenson",
+        "Charles Dickens",
+        "Oscar Wilde",
+        "H. G. Wells"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Oscar Wilde's novel follows a man whose portrait ages while he remains young.",
+      "source": null
+    },
+    {
+      "id": "game_009_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which of these countries is doubly landlocked, meaning all its neighbours are also landlocked?",
+      "options": [
+        "Czechia",
+        "Switzerland",
+        "Austria",
+        "Liechtenstein"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Liechtenstein borders only Austria and Switzerland, both of which are landlocked.",
+      "source": "https://www.dfat.gov.au/countries/liechtenstein/liechtenstein-country-brief"
+    },
+    {
+      "id": "game_009_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which of these Charles Dickens novels is largely set against the backdrop of the French Revolution?",
+      "options": [
+        "Great Expectations",
+        "A Tale of Two Cities",
+        "David Copperfield",
+        "Oliver Twist"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "A Tale of Two Cities takes place in London and Paris around the French Revolution.",
+      "source": null
+    },
+    {
+      "id": "game_009_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "History and landmarks",
+      "question": "Which of these world-famous landmarks was officially opened or dedicated first?",
+      "options": [
+        "Empire State Building",
+        "Statue of Liberty",
+        "Eiffel Tower",
+        "Tower Bridge"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Statue of Liberty was dedicated in 1886; the Eiffel Tower opened in 1889, Tower Bridge in 1894 and the Empire State Building in 1931.",
+      "source": "https://www.nps.gov/stli/learn/statue-of-liberty-facts.htm"
+    }
+  ]
+}

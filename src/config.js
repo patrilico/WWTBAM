@@ -2,7 +2,7 @@
 const fs = require('node:fs');
 
 const DEFAULTS = {
-  title: 'The Golden Ascent',
+  title: 'Millionaire',
   tagline: '',
   currency: '$',
   port: 3000,

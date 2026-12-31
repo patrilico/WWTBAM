@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "italiano_A2_quiz_1",
+  "title": "Italiano A2 — Quiz 1",
+  "language": "it",
+  "currency": "€",
+  "questions": [
+    {
+      "id": "italiano_a2_01_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Per comprare il pane fresco, vado in _____.",
+      "options": [
+        "panetteria",
+        "farmacia",
+        "biblioteca",
+        "piscina"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «panetteria».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Io _____ italiano ogni giorno. (studiare)",
+      "options": [
+        "studi",
+        "studia",
+        "studiamo",
+        "studio"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «studio».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Ogni mattina bevo una tazza di _____ calda.",
+      "options": [
+        "cioccolata",
+        "caffè",
+        "vino",
+        "tè"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «cioccolata».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Io peso 150 _____.",
+      "options": [
+        "libro",
+        "libbre",
+        "libri",
+        "libbra"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «libbre».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Maria e Luca _____ a Roma. (abitare)",
+      "options": [
+        "abitiamo",
+        "abitano",
+        "abita",
+        "abitate"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «abitano».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "La mattina faccio colazione _____ sette.",
+      "options": [
+        "alle",
+        "ai",
+        "dalle",
+        "delle"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «alle».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Non posso uscire perché _____ lavorare. (dovere)",
+      "options": [
+        "deve",
+        "devi",
+        "devono",
+        "devo"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «devo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "In cucina c'è _____ frigorifero.",
+      "options": [
+        "una",
+        "uno",
+        "un",
+        "un'"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «un».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Ieri noi _____ un film al cinema. (vedere, passato prossimo)",
+      "options": [
+        "abbiamo visto",
+        "siamo visti",
+        "avete visto",
+        "abbiamo vediamo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «abbiamo visto».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Marta si _____ alle sette ogni mattina. (svegliare)",
+      "options": [
+        "sveglio",
+        "svegli",
+        "svegliamo",
+        "sveglia"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «sveglia».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Dove sono le chiavi? Non _____ trovo. (pronome diretto)",
+      "options": [
+        "li",
+        "le",
+        "la",
+        "lo"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «le».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Giulia e Anna _____ partite ieri per Firenze.",
+      "options": [
+        "hanno",
+        "è",
+        "sono",
+        "ha"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «sono».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Da piccolo, ogni estate _____ al mare con i miei genitori. (andare, imperfetto)",
+      "options": [
+        "andava",
+        "andavi",
+        "andavamo",
+        "andavo"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «andavo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q14",
+      "level": 14,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Questo treno costa 30 euro. L'altro costa 50 euro. Questo treno è _____ caro dell'altro.",
+      "options": [
+        "meno",
+        "più",
+        "molto",
+        "troppo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «meno».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_01_q15",
+      "level": 15,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Hai telefonato a tua sorella? Sì, _____ ho telefonato stamattina. (pronome indiretto)",
+      "options": [
+        "la",
+        "le",
+        "lo",
+        "li"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «le».",
+      "source": null
+    }
+  ]
+}

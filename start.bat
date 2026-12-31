@@ -1,5 +1,5 @@
 @echo off
-title The Golden Ascent
+title Millionaire
 cd /d "%~dp0"
 where node >nul 2>nul
 if errorlevel 1 (

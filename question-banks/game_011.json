@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_011",
+  "title": "General Knowledge — Game 11",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_011_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "In which European country is the historic city of Kraków?",
+      "options": [
+        "Slovakia",
+        "Czechia",
+        "Hungary",
+        "Poland"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Kraków is a historic city in southern Poland and was once the country's royal capital.",
+      "source": null
+    },
+    {
+      "id": "game_011_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "Who wrote both The Adventures of Tom Sawyer and Adventures of Huckleberry Finn?",
+      "options": [
+        "Ernest Hemingway",
+        "Mark Twain",
+        "John Steinbeck",
+        "Jack London"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Both novels were written by Samuel Clemens under the pen name Mark Twain.",
+      "source": null
+    },
+    {
+      "id": "game_011_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Art",
+      "question": "Which artist became famous for a series of paintings depicting Campbell's soup cans?",
+      "options": [
+        "Edward Hopper",
+        "Jackson Pollock",
+        "Andy Warhol",
+        "Roy Lichtenstein"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Warhol's Campbell's Soup Cans, produced in 1962, became an iconic work of American Pop Art.",
+      "source": null
+    },
+    {
+      "id": "game_011_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "World culture",
+      "question": "Which country's national flag is a red square with a white cross in the centre?",
+      "options": [
+        "Switzerland",
+        "Iceland",
+        "Norway",
+        "Denmark"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Swiss flag features a centred white cross on a square red background.",
+      "source": null
+    },
+    {
+      "id": "game_011_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Astronomy",
+      "question": "Which planet takes the longest time to complete one rotation about its axis?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Jupiter"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Venus takes about 243 Earth days to rotate once, longer than any other planet's rotation period.",
+      "source": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "id": "game_011_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Which European capital lies on the Vltava River?",
+      "options": [
+        "Prague",
+        "Warsaw",
+        "Bratislava",
+        "Vienna"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Vltava River flows through Prague, the capital of Czechia.",
+      "source": null
+    },
+    {
+      "id": "game_011_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Philosophy",
+      "question": "Which ancient Greek philosopher wrote The Republic?",
+      "options": [
+        "Plato",
+        "Epicurus",
+        "Socrates",
+        "Aristotle"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Plato's Republic is a philosophical dialogue exploring justice and the ideal state.",
+      "source": null
+    },
+    {
+      "id": "game_011_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Cinema",
+      "question": "Who directed both The Godfather and Apocalypse Now?",
+      "options": [
+        "Steven Spielberg",
+        "Francis Ford Coppola",
+        "Martin Scorsese",
+        "Stanley Kubrick"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Coppola directed The Godfather in 1972 and Apocalypse Now in 1979.",
+      "source": null
+    },
+    {
+      "id": "game_011_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Modern history",
+      "question": "Which of these events took place during the same decade as the sinking of the Titanic?",
+      "options": [
+        "Ratification of the 19th Amendment to the U.S. Constitution",
+        "First Academy Awards ceremony",
+        "First powered flight by the Wright brothers",
+        "Opening of the Panama Canal"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Titanic sank in 1912 and the Panama Canal opened in 1914. The other events occurred in 1903, 1929 and 1920 respectively.",
+      "source": null
+    },
+    {
+      "id": "game_011_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which novel is narrated by a young girl named Scout Finch?",
+      "options": [
+        "The Secret Garden",
+        "To Kill a Mockingbird",
+        "The Grapes of Wrath",
+        "Little Women"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Scout Finch recounts her childhood in Harper Lee's novel To Kill a Mockingbird.",
+      "source": null
+    },
+    {
+      "id": "game_011_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Art history",
+      "question": "Who painted Girl with a Pearl Earring?",
+      "options": [
+        "Rembrandt van Rijn",
+        "Frans Hals",
+        "Johannes Vermeer",
+        "Pieter de Hooch"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Johannes Vermeer's seventeenth-century painting is displayed at the Mauritshuis in The Hague.",
+      "source": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring"
+    },
+    {
+      "id": "game_011_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which of these European countries shares land borders with the greatest number of other sovereign countries?",
+      "options": [
+        "Belgium",
+        "Hungary",
+        "Austria",
+        "Portugal"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Austria has eight land neighbours, compared with seven for Hungary, four for Belgium and one for Portugal.",
+      "source": null
+    },
+    {
+      "id": "game_011_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Which celebrated novel is set primarily in the fictional town of Macondo?",
+      "options": [
+        "The House of the Spirits",
+        "Love in the Time of Cholera",
+        "The Alchemist",
+        "One Hundred Years of Solitude"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Gabriel García Márquez's novel follows generations of the Buendía family in Macondo.",
+      "source": null
+    },
+    {
+      "id": "game_011_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Art history",
+      "question": "Which of these famous artists was born in present-day Belgium?",
+      "options": [
+        "René Magritte",
+        "Wassily Kandinsky",
+        "Salvador Dalí",
+        "Henri Matisse"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Magritte, a prominent Surrealist, was born in Lessines, Belgium, in 1898.",
+      "source": null
+    },
+    {
+      "id": "game_011_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "World geography",
+      "question": "Which of these major cities is situated closest to the Equator?",
+      "options": [
+        "Nairobi",
+        "Jakarta",
+        "Quito",
+        "Singapore"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Central Quito lies roughly 0.2 degrees south of the Equator; Nairobi and Singapore are about 1.3 degrees away, and Jakarta is more than 6 degrees south.",
+      "source": "https://www.eftours.com/travel-blog/travel-inspiration/visit-the-equator"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "golden-ascent",
   "version": "1.0.0",
-  "description": "The Golden Ascent - a LAN-hosted television-style trivia game",
+  "description": "Millionaire - a LAN-hosted television-style trivia game",
   "main": "server.js",
   "private": true,
   "scripts": {

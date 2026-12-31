@@ -1,4 +1,4 @@
-# The Golden Ascent
+# Millionaire
 
 A fifteen-question television-style trivia game for your home network: a main display for the TV, a quizmaster panel for a phone, and an optional audience voting page.
 

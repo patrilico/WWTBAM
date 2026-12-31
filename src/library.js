@@ -118,17 +118,12 @@ function parseBankContent(filename, content) {
     title: clean(meta.title) || base.replace(/[-_]+/g, ' '),
     description: clean(meta.description),
     source: clean(meta.source),
+    currency: clean(meta.currency),
+    language: clean(meta.language).toLowerCase(),
     questions,
     errors
   };
 }
-
-const JOKE_ANSWERS = [
-  'A very confused penguin', 'Whatever my cat says', 'A wizard named Gary', 'Seventeen sandwiches',
-  'A sentient potato', 'The moon, probably', 'Pineapple on a skateboard', 'My uncle Dave',
-  'Ask the Audience to dance', 'A suspiciously large duck', 'Nine angry hamsters', 'Wi-Fi',
-  'Something with extra cheese', 'A llama in a tuxedo', 'Banana', 'Not sure, I was busy napping'
-];
 
 function shuffled(list, random) {
   const a = list.slice();
@@ -283,19 +278,10 @@ class QuestionLibrary {
     return ties[Math.floor(this.random() * ties.length)];
   }
 
-  /**
-   * The first question of every game keeps three real options in A-C and always puts a ridiculous joke
-   * answer in D, so the correct answer is never D. One of the original wrong answers makes room for it.
-   */
-  _prepare(q, isFirst = false) {
+  _prepare(q) {
     let order = [0, 1, 2, 3];
     if (this.shuffleOptions && q.shuffle) order = shuffled(order, this.random);
-    if (!isFirst) return { ...q, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
-    const taken = new Set(q.options.map((o) => o.toLowerCase()));
-    const fresh = JOKE_ANSWERS.filter((j) => !taken.has(j.toLowerCase()));
-    const joke = fresh[Math.floor(this.random() * fresh.length)];
-    const kept = order.filter((i) => i === q.correct || order.filter((j) => j !== q.correct).slice(1).includes(i));
-    return { ...q, options: [...kept.map((i) => q.options[i]), joke], correct: kept.indexOf(q.correct), joke: 3 };
+    return { ...q, options: order.map((i) => q.options[i]), correct: order.indexOf(q.correct) };
   }
 
   _targetFor(index, count) {
@@ -311,7 +297,8 @@ class QuestionLibrary {
       return {
         bankId: bank.id,
         title: bank.title,
-        questions: fixed.map((q, i) => this._prepare({ ...q, bankId: bank.id }, i === 0)),
+        currency: bank.currency || '', language: bank.language || '',
+        questions: fixed.map((q) => this._prepare({ ...q, bankId: bank.id })),
         notes: this.playedBanks[bank.id] ? ['This bank has been played before.'] : []
       };
     }
@@ -332,7 +319,7 @@ class QuestionLibrary {
     const notes = [];
     if (borrowed) notes.push(`${borrowed} question(s) borrowed from other banks to avoid repeats or fill gaps.`);
     if (repeats) notes.push(`${repeats} question(s) have been shown before.`);
-    return { bankId: bank.id, title: bank.title, questions: picked.map((q, i) => this._prepare(q, i === 0)), notes };
+    return { bankId: bank.id, title: bank.title, currency: bank.currency || '', language: bank.language || '', questions: picked.map((q) => this._prepare(q)), notes };
   }
 
   findReplacement(bankId, index, count, excludeIds, avoidRepeats = true) {
@@ -340,7 +327,7 @@ class QuestionLibrary {
     const ownIds = new Set(bank.questions.map((q) => q.id));
     const others = this.allQuestions().filter((q) => !ownIds.has(q.id));
     const q = this._pick(this._targetFor(index, count), bank.questions, others, new Set(excludeIds), avoidRepeats);
-    return q ? this._prepare(q, index === 0) : null;
+    return q ? this._prepare(q) : null;
   }
 
   markUsed(id) {

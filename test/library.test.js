@@ -129,22 +129,14 @@ const supplied = (name) => JSON.parse(fs.readFileSync(path.join(ROOT, 'question-
 test('the supplied banks are played exactly as written, in level order', (t) => {
   const { library } = makeLibrary(t);
   assert.deepEqual(library.problems, []);
-  for (const id of ['game_001', 'game_002', 'game_003', 'game_004', 'game_005']) {
+  for (const id of ['game_001', 'game_002', 'game_003', 'game_004', 'game_005', 'game_006', 'game_007', 'game_008', 'game_009', 'game_010', 'game_011', 'game_012']) {
     const source = supplied(`${id}.json`);
     const { questions } = library.buildGame(id, 15);
     assert.deepEqual(questions.map((q) => q.question), source.questions.map((q) => q.question));
     questions.forEach((q, i) => {
       const original = source.questions[i];
-      if (i === 0) {
-        // Question 1: three real options in A-C plus a joke in D.
-        assert.equal(q.options[q.correct], original.options[original.correctAnswerIndex]);
-        assert.ok(q.correct <= 2);
-        q.options.slice(0, 3).forEach((o) => assert.ok(original.options.includes(o)));
-        assert.ok(!original.options.includes(q.options[3]));
-      } else {
-        assert.deepEqual(q.options, original.options);
-        assert.equal(q.correct, original.correctAnswerIndex);
-      }
+      assert.deepEqual(q.options, original.options);
+      assert.equal(q.correct, original.correctAnswerIndex);
       assert.equal(q.explanation, original.explanation);
       assert.equal(q.difficulty, original.level);
     });
@@ -193,20 +185,4 @@ test('new, broken and removed bank files are noticed without a restart', (t) => 
   fs.rmSync(file);
   assert.equal(library.reloadIfChanged(), true);
   assert.deepEqual(library.problems, []);
-});
-
-test('the first question of every game puts a joke answer in D and the real answer in A, B or C', (t) => {
-  const { library } = makeLibrary(t);
-  const ids = library.banks.map((b) => b.id).concat('mix');
-  for (const id of ids) {
-    for (let n = 0; n < 5; n++) {
-      const [first, second] = library.buildGame(id, 15).questions;
-      assert.ok(first.correct >= 0 && first.correct <= 2, id);
-      assert.equal(first.joke, 3);
-      assert.equal(new Set(first.options).size, 4);
-      assert.equal(second.joke, undefined);
-    }
-  }
-  const replacement = library.findReplacement('mix', 0, 15, []);
-  assert.ok(replacement.correct <= 2 && replacement.joke === 3);
 });

@@ -51,7 +51,7 @@
       </header>
 
       <section id="ready">
-        <div class="ready-kicker">Question <span id="readyNumber"></span></div>
+        <div class="ready-kicker"><span data-i18n="question">Question</span> <span id="readyNumber"></span></div>
         <div class="ready-prize" id="readyPrize"></div>
         <div class="ready-note" id="readyNote"></div>
       </section>
@@ -64,7 +64,7 @@
       <ol id="ladder"></ol>
 
       <section id="phonePanel" class="panel">
-        <h2>Phone a Friend</h2>
+        <h2 data-i18n="phone">Phone a Friend</h2>
         <div class="clock">
           <svg viewBox="0 0 120 120"><circle class="track" cx="60" cy="60" r="52"/><circle id="phoneRing" class="progress" cx="60" cy="60" r="52"/></svg>
           <span id="phoneSeconds">30</span>
@@ -73,13 +73,13 @@
       </section>
 
       <section id="pollPanel" class="panel">
-        <h2>Ask the Audience</h2>
+        <h2 data-i18n="audience">Ask the Audience</h2>
         <div id="pollJoin">
           <img id="pollQr" alt="QR code to vote">
           <div>
-            <p class="big">Vote now</p>
+            <p class="big" data-i18n="voteNow">Vote now</p>
             <p id="pollUrl"></p>
-            <p><span id="pollVotes">0</span> votes in &middot; <span id="pollSeconds"></span>s</p>
+            <p><span id="pollVotes">0</span> <span data-i18n="votesIn">votes in</span> &middot; <span id="pollSeconds"></span>s</p>
           </div>
         </div>
         <div id="pollChart"></div>
@@ -87,22 +87,22 @@
       </section>
 
       <section id="explainPanel" class="panel">
-        <h2>Did you know?</h2>
+        <h2 data-i18n="didYouKnow">Did you know?</h2>
         <p id="explainText"></p>
         <p id="explainSource"></p>
       </section>
 
       <section id="milestone">
         <div class="burst"></div>
-        <p>Milestone reached</p>
+        <p data-i18n="milestone">Milestone reached</p>
         <strong id="milestoneAmount"></strong>
-        <p>guaranteed</p>
+        <p data-i18n="guaranteedWord">guaranteed</p>
       </section>
 
       <section id="lobby" class="screen">
         <img class="hero-logo logo-art" alt="">
         <div class="join">
-          <figure><img id="qrControl" alt="Quizmaster QR code"><figcaption><b>Quizmaster</b><span id="urlControl"></span><em>PIN required</em></figcaption></figure>
+          <figure><img id="qrControl" alt="Quizmaster QR code"><figcaption><b>Quizmaster</b><span id="urlControl"></span><em data-i18n="runShow">Run the show</em></figcaption></figure>
           <figure><img id="qrVote" alt="Audience QR code"><figcaption><b>Audience</b><span id="urlVote"></span><em>Vote from your phone</em></figcaption></figure>
         </div>
         <p class="hint">Extra screens: open <span id="urlDisplay"></span> on any device on this network</p>
@@ -123,7 +123,7 @@
       </section>
 
       <div id="flash"></div>
-      <div id="paused"><div><strong>Paused</strong><p>The show will continue shortly</p></div></div>
+      <div id="paused"><div><strong data-i18n="paused">Paused</strong><p data-i18n="pausedNote">The show will continue shortly</p></div></div>
     </main>
   </div>
 
@@ -141,6 +141,7 @@
 
   <script src="/socket.io/socket.io.js"></script>
   <script src="/static/shared/common.js"></script>
+  <script src="/static/shared/i18n.js"></script>
   <script src="/static/shared/audio.js"></script>
   <script src="/static/display/fx.js"></script>
   <script src="/static/display/display.js"></script>

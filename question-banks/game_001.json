@@ -11,12 +11,12 @@
       "category": "Everyday knowledge",
       "question": "How many days are in a leap year?",
       "options": [
+        "366",
         "364",
         "365",
-        "367",
-        "366"
+        "367"
       ],
-      "correctAnswerIndex": 3,
+      "correctAnswerIndex": 0,
       "explanation": "A leap year has an extra day in February, giving it 366 days.",
       "source": null
     },

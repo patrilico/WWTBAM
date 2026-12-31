@@ -300,14 +300,12 @@ class GameEngine extends EventEmitter {
     let pool = 1 - share;
     // On hard questions the crowd is sometimes confidently wrong.
     if (progress > 0.6 && this.random() < 0.25) {
-      const serious = wrong.filter((i) => i !== q.joke);
-      const decoy = serious[Math.floor(this.random() * serious.length)];
+      const decoy = wrong[Math.floor(this.random() * wrong.length)];
       const pull = Math.max(pool * 0.7, Math.min(pool, share + 0.05));
       weights[decoy] += pull;
       pool -= pull;
     }
-    // The joke answer on question 1 gets almost no votes.
-    const noise = wrong.map((i) => (0.3 + this.random()) * (i === q.joke ? 0.05 : 1));
+    const noise = wrong.map(() => 0.3 + this.random());
     const sum = noise.reduce((a, b) => a + b, 0);
     wrong.forEach((i, n) => { weights[i] += (pool * noise[n]) / sum; });
     return toPercentages(weights);
@@ -390,11 +388,14 @@ class GameEngine extends EventEmitter {
   }
 
   publicState() {
-    const { prizes, milestones, currency, title, tagline, lifelines } = this.config;
+    const { prizes, milestones, title, tagline, lifelines } = this.config;
+    // A question bank may play for its own currency (for example euros).
+    const currency = (this.game && this.game.currency) || this.config.currency;
     return {
       title,
       tagline,
       currency,
+      language: (this.game && this.game.language) || 'en',
       prizes,
       milestones,
       phase: this.phase,

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_012",
+  "title": "General Knowledge — Game 12",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_012_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "What is the capital city of Peru?",
+      "options": [
+        "Quito",
+        "Santiago",
+        "Bogotá",
+        "Lima"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Lima is Peru's capital, located near the Pacific coast.",
+      "source": null
+    },
+    {
+      "id": "game_012_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "Which fictional bear was named after a London railway station?",
+      "options": [
+        "Winnie-the-Pooh",
+        "Paddington",
+        "Baloo",
+        "Rupert Bear"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Michael Bond's character was found at Paddington station, which gave him his name.",
+      "source": null
+    },
+    {
+      "id": "game_012_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Art history",
+      "question": "Which artist sculpted the marble David displayed in Florence's Galleria dell'Accademia?",
+      "options": [
+        "Gian Lorenzo Bernini",
+        "Donatello",
+        "Auguste Rodin",
+        "Michelangelo"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Michelangelo's celebrated marble statue was completed in 1504 and is now housed in the Accademia Gallery.",
+      "source": null
+    },
+    {
+      "id": "game_012_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "What is the official currency of Poland?",
+      "options": [
+        "Forint",
+        "Złoty",
+        "Koruna",
+        "Euro"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Poland uses the złoty as its national currency.",
+      "source": null
+    },
+    {
+      "id": "game_012_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Languages",
+      "question": "Flemish refers to varieties of which language spoken in northern Belgium?",
+      "options": [
+        "German",
+        "Dutch",
+        "Danish",
+        "French"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Flemish is a term commonly used for varieties of Dutch spoken in Flanders.",
+      "source": null
+    },
+    {
+      "id": "game_012_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Classical music",
+      "question": "Which composer wrote the violin concertos collectively known as The Four Seasons?",
+      "options": [
+        "George Frideric Handel",
+        "Wolfgang Amadeus Mozart",
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Vivaldi's four concertos portray spring, summer, autumn and winter.",
+      "source": null
+    },
+    {
+      "id": "game_012_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "The historic region of Transylvania lies primarily in which present-day country?",
+      "options": [
+        "Romania",
+        "Hungary",
+        "Ukraine",
+        "Bulgaria"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Transylvania is a historical region in central and northwestern Romania.",
+      "source": null
+    },
+    {
+      "id": "game_012_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which play by William Shakespeare features the characters Prospero, Miranda and Ariel?",
+      "options": [
+        "Twelfth Night",
+        "A Midsummer Night's Dream",
+        "The Tempest",
+        "The Merchant of Venice"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Prospero, his daughter Miranda, and the spirit Ariel are major characters in The Tempest.",
+      "source": null
+    },
+    {
+      "id": "game_012_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Architecture",
+      "question": "Which of these famous landmarks was designed by Antoni Gaudí?",
+      "options": [
+        "Palace of Versailles",
+        "Guggenheim Museum Bilbao",
+        "The Alhambra",
+        "Sagrada Família"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Gaudí took over the design of the Sagrada Família basilica in Barcelona in 1883.",
+      "source": null
+    },
+    {
+      "id": "game_012_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Science and general knowledge",
+      "question": "The Beaufort scale classifies the intensity of which natural phenomenon?",
+      "options": [
+        "Wind",
+        "Rainfall",
+        "Ocean tides",
+        "Earthquakes"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Beaufort scale classifies wind force, with levels related to wind speed and observable conditions.",
+      "source": null
+    },
+    {
+      "id": "game_012_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Which British author created the fictional intelligence officer George Smiley?",
+      "options": [
+        "Graham Greene",
+        "John le Carré",
+        "Ian Fleming",
+        "Frederick Forsyth"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "George Smiley is a recurring character in John le Carré's spy novels, including Tinker Tailor Soldier Spy.",
+      "source": null
+    },
+    {
+      "id": "game_012_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "World geography",
+      "question": "Which country has coastlines on both the Black Sea and the Caspian Sea?",
+      "options": [
+        "Georgia",
+        "Türkiye",
+        "Russia",
+        "Azerbaijan"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Russia's southern territories reach both the Black Sea and the Caspian Sea.",
+      "source": null
+    },
+    {
+      "id": "game_012_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "History",
+      "question": "Who was president of the United States when the country purchased Alaska from Russia?",
+      "options": [
+        "Ulysses S. Grant",
+        "Abraham Lincoln",
+        "Andrew Johnson",
+        "James Buchanan"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The Alaska Purchase took place in 1867 during Andrew Johnson's presidency.",
+      "source": "https://history.state.gov/milestones/1866-1898/alaska-purchase"
+    },
+    {
+      "id": "game_012_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Art history",
+      "question": "Which Spanish painter created Las Meninas, the famous scene of the royal court displayed in the Prado Museum?",
+      "options": [
+        "Diego Velázquez",
+        "Francisco Goya",
+        "El Greco",
+        "Pablo Picasso"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Velázquez painted Las Meninas in 1656 while serving as a court painter to Philip IV.",
+      "source": "https://boletin.museodelprado.es/index.php/bmp/es/article/download/1542/1542/1542"
+    },
+    {
+      "id": "game_012_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which of these classic novels was written by the author who published under the name George Eliot?",
+      "options": [
+        "Middlemarch",
+        "North and South",
+        "Jane Eyre",
+        "Wuthering Heights"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Mary Ann Evans, better known by her pen name George Eliot, wrote Middlemarch.",
+      "source": null
+    }
+  ]
+}
