@@ -60,7 +60,7 @@ test('display and control stay in sync and the answer stays private', async (t) 
   const display = await connect({ role: 'display' });
   const phone = await connect({ role: 'audience', voterId: 'phone-1' });
 
-  assert.equal(host.last().banks.length, 11);
+  assert.equal(host.last().banks.length, 21);
   assert.equal((await host.act('start', { bankId: 'game-02-crosswinds', contestant: 'Grace' })).ok, true);
   await host.act('continueIntro');
   await host.act('showQuestion');

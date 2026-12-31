@@ -300,31 +300,23 @@ for (const bankId of ['game_001', 'game_002']) {
       engine.action('revealAll');
       const shown = engine.publicState();
       assert.equal(shown.question.text, expected.question);
-      // Question 1 swaps one wrong option for a joke in D; every other question is as written.
-      const answerIndex = level === 1 ? shown.question.options.indexOf(expected.options[expected.correctAnswerIndex]) : expected.correctAnswerIndex;
-      if (level === 1) {
-        assert.ok(answerIndex >= 0 && answerIndex <= 2, 'the real answer is in A, B or C');
-        assert.ok(!expected.options.includes(shown.question.options[3]), 'D is the joke answer');
-        shown.question.options.slice(0, 3).forEach((o) => assert.ok(expected.options.includes(o)));
-      } else {
-        assert.deepEqual(shown.question.options, expected.options);
-      }
+      assert.deepEqual(shown.question.options, expected.options);
       assert.equal(shown.question.correct, null);
       assert.ok(!JSON.stringify(shown).includes(expected.explanation), 'explanation stays private');
-      assert.equal(engine.hostState().private.correct, answerIndex);
+      assert.equal(engine.hostState().private.correct, expected.correctAnswerIndex);
       assert.equal(engine.hostState().private.explanation, expected.explanation);
       if (level === 2) {
         engine.action('lifeline', { id: 'fifty' });
         assert.equal(engine.publicState().question.removed.length, 2);
-        assert.ok(!engine.publicState().question.removed.includes(answerIndex));
+        assert.ok(!engine.publicState().question.removed.includes(expected.correctAnswerIndex));
       }
       if (level === 3) { engine.action('lifeline', { id: 'phone' }); engine.action('dismissOverlay'); }
       if (level === 4) { engine.action('lifeline', { id: 'audience', mode: 'simulated' }); engine.action('dismissOverlay'); }
-      engine.action('select', { option: answerIndex });
+      engine.action('select', { option: expected.correctAnswerIndex });
       engine.action('lock');
       assert.equal(engine.publicState().question.correct, null);
       engine.action('reveal');
-      assert.equal(engine.publicState().question.correct, answerIndex);
+      assert.equal(engine.publicState().question.correct, expected.correctAnswerIndex);
       if (level < 15) engine.action('next');
     }
     await sleep(80);
@@ -504,4 +496,25 @@ test('playing for fun to the top ends with the banked prize, not the grand prize
   const state = engine.publicState();
   assert.equal(state.outcome, 'fun');
   assert.equal(state.winnings, 0);
+});
+
+test('a bank can play for its own currency, and other banks keep the default', (t) => {
+  const { engine } = setup(t);
+  assert.equal(engine.publicState().currency, '$');
+  engine.action('start', { bankId: 'italiano_A2_quiz_1', contestant: 'Ada' });
+  assert.equal(engine.publicState().currency, '€');
+  engine.action('reset');
+  assert.equal(engine.publicState().currency, '$');
+  engine.action('start', { bankId: 'game_001', contestant: 'Ada' });
+  assert.equal(engine.publicState().currency, '$');
+});
+
+test('the on-screen language follows the question bank', (t) => {
+  const { engine } = setup(t);
+  assert.equal(engine.publicState().language, 'en');
+  engine.action('start', { bankId: 'italiano_A2_quiz_2', contestant: 'Ada' });
+  assert.equal(engine.publicState().language, 'it');
+  engine.action('reset');
+  engine.action('start', { bankId: 'game_001', contestant: 'Ada' });
+  assert.equal(engine.publicState().language, 'en');
 });

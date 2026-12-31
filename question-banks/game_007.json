@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_007",
+  "title": "General Knowledge — Game 07",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_007_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Animals",
+      "question": "Which animal is commonly called the king of the jungle?",
+      "options": [
+        "Elephant",
+        "Tiger",
+        "Gorilla",
+        "Lion"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The lion is traditionally described as the king of the jungle, although lions mainly live in grasslands and savannas.",
+      "source": null
+    },
+    {
+      "id": "game_007_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "In the Harry Potter stories, what is the name of the school Harry attends?",
+      "options": [
+        "Neverland",
+        "Narnia",
+        "Hogwarts",
+        "Camelot"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Harry Potter attends Hogwarts School of Witchcraft and Wizardry.",
+      "source": null
+    },
+    {
+      "id": "game_007_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "Which instrument is used to find magnetic north?",
+      "options": [
+        "Compass",
+        "Sundial",
+        "Stopwatch",
+        "Thermometer"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "A magnetic compass indicates direction using Earth's magnetic field.",
+      "source": null
+    },
+    {
+      "id": "game_007_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "Which country is home to the Leaning Tower of Pisa?",
+      "options": [
+        "Italy",
+        "Greece",
+        "Spain",
+        "France"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The famous tilted bell tower stands in Pisa, Italy.",
+      "source": null
+    },
+    {
+      "id": "game_007_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Sports",
+      "question": "Wimbledon is a major tournament in which sport?",
+      "options": [
+        "Golf",
+        "Rugby",
+        "Cricket",
+        "Tennis"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Wimbledon is one of tennis's four Grand Slam tournaments.",
+      "source": null
+    },
+    {
+      "id": "game_007_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Buenos Aires is the capital of which country?",
+      "options": [
+        "Chile",
+        "Argentina",
+        "Brazil",
+        "Uruguay"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Buenos Aires is Argentina's capital and largest city.",
+      "source": null
+    },
+    {
+      "id": "game_007_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Who wrote The Chronicles of Narnia?",
+      "options": [
+        "J. R. R. Tolkien",
+        "Lewis Carroll",
+        "C. S. Lewis",
+        "Roald Dahl"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "C. S. Lewis wrote the seven fantasy books in The Chronicles of Narnia.",
+      "source": null
+    },
+    {
+      "id": "game_007_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Art",
+      "question": "Which artist is famous for painting melting clocks in The Persistence of Memory?",
+      "options": [
+        "Salvador Dalí",
+        "Pablo Picasso",
+        "Henri Matisse",
+        "René Magritte"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Dalí's surrealist painting depicts soft, melting pocket watches.",
+      "source": null
+    },
+    {
+      "id": "game_007_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "World geography",
+      "question": "The city of Marrakech is located in which country?",
+      "options": [
+        "Morocco",
+        "Algeria",
+        "Tunisia",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Marrakech is a historic city in western Morocco.",
+      "source": null
+    },
+    {
+      "id": "game_007_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "In which Shakespeare play do Rosencrantz and Guildenstern appear?",
+      "options": [
+        "King Lear",
+        "Othello",
+        "Hamlet",
+        "Macbeth"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The two courtiers are summoned to visit Prince Hamlet.",
+      "source": null
+    },
+    {
+      "id": "game_007_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Art history",
+      "question": "Claude Monet is most closely associated with which artistic movement?",
+      "options": [
+        "Surrealism",
+        "Expressionism",
+        "Cubism",
+        "Impressionism"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Monet was a leading Impressionist, a movement named for his painting Impression, Sunrise.",
+      "source": null
+    },
+    {
+      "id": "game_007_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which country shares land borders with both Germany and Italy?",
+      "options": [
+        "Belgium",
+        "Austria",
+        "Netherlands",
+        "Poland"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Austria borders Germany to the northwest and Italy to the south.",
+      "source": null
+    },
+    {
+      "id": "game_007_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which of these European capitals lies farthest north?",
+      "options": [
+        "Amsterdam",
+        "London",
+        "Dublin",
+        "Berlin"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Dublin is at roughly 53.3° north, farther north than Berlin, Amsterdam or London.",
+      "source": null
+    },
+    {
+      "id": "game_007_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which novel features the former prisoner Jean Valjean as a central character?",
+      "options": [
+        "The Three Musketeers",
+        "Les Misérables",
+        "War and Peace",
+        "The Count of Monte Cristo"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Jean Valjean is the central character of Victor Hugo's Les Misérables.",
+      "source": null
+    },
+    {
+      "id": "game_007_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which of these books was written by a winner of the Nobel Prize in Literature?",
+      "options": [
+        "The Catcher in the Rye",
+        "The Old Man and the Sea",
+        "The Hobbit",
+        "To Kill a Mockingbird"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Ernest Hemingway, author of The Old Man and the Sea, received the 1954 Nobel Prize in Literature.",
+      "source": "https://www.britannica.com/biography/Ernest-Hemingway"
+    }
+  ]
+}

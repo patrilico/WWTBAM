@@ -12,7 +12,7 @@ function sandbox() {
   const dataDir = path.join(dir, 'data');
   fs.mkdirSync(banksDir);
   for (const name of fs.readdirSync(path.join(ROOT, 'question-banks'))) {
-    if (/^game[-_].*\.json$/.test(name)) fs.copyFileSync(path.join(ROOT, 'question-banks', name), path.join(banksDir, name));
+    if (/^(game|italiano)[-_].*\.json$/.test(name)) fs.copyFileSync(path.join(ROOT, 'question-banks', name), path.join(banksDir, name));
   }
   return { dir, banksDir, dataDir, remove: () => fs.rmSync(dir, { recursive: true, force: true }) };
 }

@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "italiano_A2_quiz_3",
+  "title": "Italiano A2 — Quiz 3",
+  "language": "it",
+  "currency": "€",
+  "questions": [
+    {
+      "id": "italiano_a2_03_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "A colazione Luca mangia pane con burro e _____.",
+      "options": [
+        "panna",
+        "mostarda",
+        "olive",
+        "marmellata"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «marmellata».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "A che ora pranza Lucia?",
+      "options": [
+        "8h00",
+        "21h00",
+        "13h00",
+        "18h00"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «13h00».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Per sapere che ore sono, guardo l'_____.",
+      "options": [
+        "armadio",
+        "ascensore",
+        "orologio",
+        "ombrello"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «orologio».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Le mie scarpe sono _____. (rosso)",
+      "options": [
+        "rosse",
+        "rossi",
+        "rosso",
+        "rossa"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «rosse».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Voi _____ venire alla festa stasera? (potere)",
+      "options": [
+        "possiamo",
+        "possono",
+        "puoi",
+        "potete"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «potete».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Il treno parte _____ otto e mezza.",
+      "options": [
+        "ai",
+        "agli",
+        "alle",
+        "all'"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «alle».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Per prendere un volo per Milano, vado all'_____.",
+      "options": [
+        "aeroporto",
+        "ospedale",
+        "ufficio",
+        "albergo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «aeroporto».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Io e mia sorella _____ chiamiamo Giulia e Sara. (chiamarsi)",
+      "options": [
+        "si",
+        "ci",
+        "vi",
+        "mi"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «ci».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Ieri ho _____ un'e-mail al professore. (scrivere)",
+      "options": [
+        "scrivuto",
+        "scrivato",
+        "scritto",
+        "scrivevo"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «scritto».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Il libro è sul tavolo, vicino _____ lampada.",
+      "options": [
+        "al",
+        "allo",
+        "alle",
+        "alla"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «alla».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Conosci quei ragazzi? Sì, _____ conosco bene. (pronome diretto)",
+      "options": [
+        "li",
+        "le",
+        "lo",
+        "la"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «li».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Laura è _____ a casa prima di cena. (tornare, passato prossimo)",
+      "options": [
+        "tornato",
+        "tornata",
+        "tornate",
+        "tornati"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «tornata».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Mentre io _____ la cena, mio fratello guardava la TV. (preparare, imperfetto)",
+      "options": [
+        "preparavo",
+        "preparava",
+        "preparavi",
+        "preparavamo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «preparavo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q14",
+      "level": 14,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Non ho più mele. Devo comprar_____ altre tre. (pronome partitivo)",
+      "options": [
+        "ci",
+        "lo",
+        "ne",
+        "la"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «ne».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_03_q15",
+      "level": 15,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Hai dato il libro a Marco? Sì, _____ ho dato il libro ieri. (pronome indiretto)",
+      "options": [
+        "lo",
+        "li",
+        "la",
+        "gli"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «gli».",
+      "source": null
+    }
+  ]
+}

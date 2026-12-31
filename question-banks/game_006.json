@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_006",
+  "title": "General Knowledge — Game 06",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_006_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "How many sides does a triangle have?",
+      "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Three"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "A triangle is a polygon with three sides and three angles.",
+      "source": null
+    },
+    {
+      "id": "game_006_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Art",
+      "question": "Who painted the Mona Lisa?",
+      "options": [
+        "Michelangelo",
+        "Claude Monet",
+        "Leonardo da Vinci",
+        "Raphael"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Leonardo da Vinci painted the portrait now displayed in the Louvre in Paris.",
+      "source": null
+    },
+    {
+      "id": "game_006_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "Which fairy-tale character loses a glass slipper at a royal ball?",
+      "options": [
+        "Snow White",
+        "Cinderella",
+        "Sleeping Beauty",
+        "Rapunzel"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "In the familiar version of Cinderella, the prince uses the glass slipper to identify her.",
+      "source": null
+    },
+    {
+      "id": "game_006_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "In which city is the Colosseum located?",
+      "options": [
+        "Athens",
+        "Venice",
+        "Florence",
+        "Rome"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Colosseum is an ancient Roman amphitheatre in the Italian capital.",
+      "source": null
+    },
+    {
+      "id": "game_006_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "What colour is a typical emerald gemstone?",
+      "options": [
+        "Green",
+        "Blue",
+        "Red",
+        "Purple"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Emerald is the green variety of the mineral beryl.",
+      "source": null
+    },
+    {
+      "id": "game_006_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "In which country is the Taj Mahal located?",
+      "options": [
+        "Pakistan",
+        "India",
+        "Iran",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "The Taj Mahal is a mausoleum in Agra, India.",
+      "source": null
+    },
+    {
+      "id": "game_006_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Who wrote Romeo and Juliet?",
+      "options": [
+        "William Shakespeare",
+        "Charles Dickens",
+        "Jane Austen",
+        "Oscar Wilde"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Shakespeare wrote the tragedy of the two young lovers from Verona.",
+      "source": null
+    },
+    {
+      "id": "game_006_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Music",
+      "question": "Which instrument is played by plucking its strings and typically rests on the floor beside the musician?",
+      "options": [
+        "Clarinet",
+        "Harp",
+        "Trumpet",
+        "Violin"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "A concert harp is played by plucking its strings with the fingers.",
+      "source": null
+    },
+    {
+      "id": "game_006_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "In which U.S. state is Grand Canyon National Park located?",
+      "options": [
+        "Colorado",
+        "Arizona",
+        "Utah",
+        "Nevada"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Grand Canyon National Park is in northern Arizona.",
+      "source": null
+    },
+    {
+      "id": "game_006_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Art",
+      "question": "Which artist painted The Starry Night in 1889?",
+      "options": [
+        "Vincent van Gogh",
+        "Pablo Picasso",
+        "Edvard Munch",
+        "Paul Cézanne"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Van Gogh painted The Starry Night during his stay at Saint-Rémy in France.",
+      "source": null
+    },
+    {
+      "id": "game_006_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Who wrote the novel The Great Gatsby?",
+      "options": [
+        "Ernest Hemingway",
+        "Mark Twain",
+        "John Steinbeck",
+        "F. Scott Fitzgerald"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "Fitzgerald's novel, published in 1925, explores wealth and ambition during the Jazz Age.",
+      "source": null
+    },
+    {
+      "id": "game_006_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "In which modern-day country is the ancient city of Petra?",
+      "options": [
+        "Israel",
+        "Lebanon",
+        "Jordan",
+        "Egypt"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Petra, famous for buildings carved into rock, lies in southern Jordan.",
+      "source": null
+    },
+    {
+      "id": "game_006_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Geography",
+      "question": "Which of these countries does not share a land border with Germany?",
+      "options": [
+        "Netherlands",
+        "Czechia",
+        "Italy",
+        "Poland"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Germany borders Poland, Czechia and the Netherlands, but not Italy.",
+      "source": null
+    },
+    {
+      "id": "game_006_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which of these novels or books was published first?",
+      "options": [
+        "The Hobbit",
+        "Nineteen Eighty-Four",
+        "Animal Farm",
+        "The Catcher in the Rye"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "The Hobbit appeared in 1937, Animal Farm in 1945, Nineteen Eighty-Four in 1949 and The Catcher in the Rye in 1951.",
+      "source": "https://courses.oermn.org/pluginfile.php/10234/mod_resource/content/1/Hobbit_Background.pdf"
+    },
+    {
+      "id": "game_006_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "Art history",
+      "question": "Which French artist painted Liberty Leading the People, depicting the July Revolution of 1830?",
+      "options": [
+        "Édouard Manet",
+        "Jacques-Louis David",
+        "Eugène Delacroix",
+        "Claude Monet"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Delacroix painted the allegorical scene following the July Revolution of 1830.",
+      "source": "https://boutique.louvre.fr/en/product/13404-notebook-eugene-delacroix-liberty-leading-the-people.html"
+    }
+  ]
+}

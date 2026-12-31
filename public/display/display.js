@@ -19,6 +19,9 @@
 
   var assets = { images: { lifelines: {} }, video: {} };
   var previous = null;
+  var lang = 'en';
+  var T = function (key) { return G.t(lang, key); };
+  var lifelineKey = { fifty: 'fifty', phone: 'phone', audience: 'audience', doubleDip: 'doubleDip' };
   var state = null;
   var phoneClock = G.Countdown();
   var pollClock = G.Countdown();
@@ -157,25 +160,27 @@
 
   function renderHeader(s) {
     $('#contestant').textContent = s.contestant || '';
-    $('#bankroll').textContent = 'Banked ' + G.money(s.currency, s.winnings || (s.correctCount ? s.prizes[s.correctCount - 1] : 0));
+    $('#bankroll').textContent = T('banked') + ' ' + G.money(s.currency, s.winnings || (s.correctCount ? s.prizes[s.correctCount - 1] : 0));
     var holder = G.clear($('#lifelines'));
     s.lifelines.forEach(function (l) {
       var badge = el('div', 'lifeline ' + (l.status || (l.used ? 'used' : 'available')));
-      badge.title = l.label;
+      var name = lifelineKey[l.id] ? T(lifelineKey[l.id]) : l.label;
+      badge.title = name;
       var image = el('img');
-      image.alt = l.label;
+      image.alt = name;
       if (assets.images.lifelines[l.id]) image.src = '/assets/' + assets.images.lifelines[l.id];
       badge.appendChild(image);
       var was = previous && previous.lifelines.filter(function (p) { return p.id === l.id; })[0];
       if (was && !was.used && l.used) badge.classList.add('fresh');
-      if (l.status === 'locked') badge.title = l.label + ' (not available with 50:50 on the same question)';
+      if (l.status === 'locked') badge.title = name + ' (50:50 / Double Dip)';
       holder.appendChild(badge);
     });
   }
 
   function renderLadder(s) {
     var list = $('#ladder');
-    if (list.children.length !== s.prizes.length) {
+    if (list.children.length !== s.prizes.length || list.dataset.currency !== s.currency) {
+      list.dataset.currency = s.currency;
       G.clear(list);
       s.prizes.forEach(function (amount, i) {
         var row = el('li');
@@ -291,8 +296,8 @@
     panel.classList.toggle('open', open);
     if (!open) return;
     phoneClock.set(o.remainingMs, o.status === 'running' && !state.paused);
-    $('#phoneStatus').textContent = o.status === 'ready' ? 'Connecting your friend…'
-      : o.status === 'running' ? 'The clock is running' : 'Time is up';
+    $('#phoneStatus').textContent = o.status === 'ready' ? T('connecting')
+      : o.status === 'running' ? T('clockRunning') : T('timeUp');
     tickPhone();
   }
 
@@ -334,7 +339,7 @@
       $('#pollStatus').textContent = '';
       tickPoll();
     } else if (polling) {
-      $('#pollStatus').textContent = 'Polling the studio audience…';
+      $('#pollStatus').textContent = T('polling');
       if (!pollShuffle) {
         setBars([0, 0, 0, 0], removed);
         pollShuffle = window.setInterval(function () {
@@ -343,8 +348,8 @@
       }
     } else {
       setBars(o.percentages, removed, true);
-      $('#pollStatus').textContent = o.total === null ? 'Studio audience poll'
-        : o.total === 0 ? 'No votes were received' : o.total + (o.total === 1 ? ' vote' : ' votes');
+      $('#pollStatus').textContent = o.total === null ? T('pollTitle')
+        : o.total === 0 ? T('noVotes') : o.total + ' ' + (o.total === 1 ? T('vote') : T('votes'));
     }
   }
 
@@ -359,21 +364,21 @@
     if (!open) return;
     $('#explainText').textContent = q.explanation;
     $('#explainText').className = q.explanation.length > 220 ? 'long' : '';
-    $('#explainSource').textContent = q.source ? 'Source: ' + q.source : '';
+    $('#explainSource').textContent = q.source ? T('source') + ' ' + q.source : '';
   }
 
   function renderReady(s) {
     var prize = s.prizes[s.level - 1];
-    $('#readyNumber').textContent = s.level + ' of ' + s.prizes.length;
+    $('#readyNumber').textContent = s.level + ' ' + T('of') + ' ' + s.prizes.length;
     $('#readyPrize').textContent = G.money(s.currency, prize);
     if (s.fun) {
-      $('#readyPrize').textContent = 'For fun';
-      $('#readyNote').textContent = 'Nothing more to win, just enjoy it';
+      $('#readyPrize').textContent = T('forFun');
+      $('#readyNote').textContent = T('funNote');
       return;
     }
-    var note = s.guaranteed ? G.money(s.currency, s.guaranteed) + ' is guaranteed' : 'No milestone secured yet';
-    if (s.level === s.prizes.length) note = 'The final question';
-    else if (s.milestones.indexOf(s.level) >= 0) note = 'A milestone question';
+    var note = s.guaranteed ? G.money(s.currency, s.guaranteed) + ' ' + T('guaranteed') : T('noMilestone');
+    if (s.level === s.prizes.length) note = T('finalQuestion');
+    else if (s.milestones.indexOf(s.level) >= 0) note = T('milestoneQuestion');
     $('#readyNote').textContent = note;
   }
 
@@ -382,12 +387,12 @@
     body.classList.toggle('show-end', show);
     ['won', 'lost', 'walked', 'fun'].forEach(function (o) { body.classList.toggle('outcome-' + o, s.outcome === o); });
     if (!show) return;
-    var name = s.contestant || 'Our contestant';
+    var name = s.contestant || T('contestant');
     var copy = {
-      won: ['The summit is yours', name, 'has answered every question'],
-      lost: ['End of the climb', 'Game over', name + ' goes home with'],
-      walked: ['A wise retreat', name, 'walks away with'],
-      fun: ['Just for fun', name, 'played on to the top, and still goes home with']
+      won: [T('wonKicker'), name, T('wonSub')],
+      lost: [T('lostKicker'), T('gameOver'), name + ' ' + T('lostSub')],
+      walked: [T('walkedKicker'), name, T('walkedSub')],
+      fun: [T('funKicker'), name, T('funSub')]
     }[s.outcome] || ['', '', ''];
     $('#endKicker').textContent = copy[0];
     $('#endHeadline').textContent = copy[1];
@@ -424,9 +429,16 @@
     return 'idle';
   }
 
+  /** Re-words every fixed label on the page for the current language. */
+  function applyLanguage() {
+    document.documentElement.lang = lang;
+    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (n) { n.textContent = T(n.dataset.i18n); });
+  }
+
   function render(s) {
     previous = state;
     state = s;
+    if (lang !== s.language) { lang = s.language; applyLanguage(); }
     body.dataset.phase = s.phase;
     body.dataset.mood = moodFor(s);
     body.classList.toggle('is-paused', s.paused);

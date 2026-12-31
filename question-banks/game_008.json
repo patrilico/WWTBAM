@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "id": "game_008",
+  "title": "General Knowledge — Game 08",
+  "language": "en",
+  "questions": [
+    {
+      "id": "game_008_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "General knowledge",
+      "question": "Which direction is opposite to north?",
+      "options": [
+        "Northeast",
+        "West",
+        "East",
+        "South"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "South is the direction 180 degrees opposite north.",
+      "source": null
+    },
+    {
+      "id": "game_008_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Literature",
+      "question": "According to legend, which king led the Knights of the Round Table?",
+      "options": [
+        "King Arthur",
+        "King Henry VIII",
+        "King Richard III",
+        "King Midas"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "King Arthur and his knights are central figures in Arthurian legend.",
+      "source": null
+    },
+    {
+      "id": "game_008_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Geography",
+      "question": "In which country is the Great Wall located?",
+      "options": [
+        "Japan",
+        "Vietnam",
+        "South Korea",
+        "China"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "The Great Wall is a series of fortifications across northern China.",
+      "source": null
+    },
+    {
+      "id": "game_008_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "General trivia",
+      "question": "Which board game involves buying properties and charging other players rent?",
+      "options": [
+        "Scrabble",
+        "Risk",
+        "Clue",
+        "Monopoly"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "In standard Monopoly, players buy properties and collect rent.",
+      "source": null
+    },
+    {
+      "id": "game_008_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Art",
+      "question": "Which flower appears in a famous series of still-life paintings by Vincent van Gogh?",
+      "options": [
+        "Orchid",
+        "Sunflower",
+        "Tulip",
+        "Rose"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Van Gogh's Sunflowers paintings are among his best-known works.",
+      "source": null
+    },
+    {
+      "id": "game_008_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "What is the capital of Australia?",
+      "options": [
+        "Sydney",
+        "Melbourne",
+        "Canberra",
+        "Perth"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Canberra is Australia's national capital.",
+      "source": null
+    },
+    {
+      "id": "game_008_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Literature",
+      "question": "Which Belgian detective was created by Agatha Christie?",
+      "options": [
+        "Hercule Poirot",
+        "Sherlock Holmes",
+        "Inspector Morse",
+        "Philip Marlowe"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Poirot appears in many of Christie's mystery novels.",
+      "source": null
+    },
+    {
+      "id": "game_008_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Geography",
+      "question": "Which country includes the islands of Sicily and Sardinia?",
+      "options": [
+        "Greece",
+        "Italy",
+        "Spain",
+        "France"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Sicily and Sardinia are Italy's two largest islands.",
+      "source": null
+    },
+    {
+      "id": "game_008_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Mythology",
+      "question": "Which Greek god is most closely associated with the sea?",
+      "options": [
+        "Apollo",
+        "Ares",
+        "Poseidon",
+        "Hermes"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Poseidon is the Greek god of the sea, earthquakes and horses.",
+      "source": null
+    },
+    {
+      "id": "game_008_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Entertainment",
+      "question": "Which actor played the title character in the 1994 film Forrest Gump?",
+      "options": [
+        "Brad Pitt",
+        "Tom Cruise",
+        "Tom Hanks",
+        "Kevin Costner"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "Tom Hanks won the Academy Award for Best Actor for his performance as Forrest Gump.",
+      "source": null
+    },
+    {
+      "id": "game_008_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Literature",
+      "question": "Who wrote The Handmaid's Tale?",
+      "options": [
+        "Margaret Atwood",
+        "Virginia Woolf",
+        "Toni Morrison",
+        "Alice Munro"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Canadian author Margaret Atwood published the dystopian novel in 1985.",
+      "source": null
+    },
+    {
+      "id": "game_008_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Art and geography",
+      "question": "The Prado Museum is located in which European capital?",
+      "options": [
+        "Vienna",
+        "Rome",
+        "Madrid",
+        "Lisbon"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "The Prado is a major art museum in Madrid, Spain.",
+      "source": null
+    },
+    {
+      "id": "game_008_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Sculpture",
+      "question": "Which sculptor created the famous work The Thinker?",
+      "options": [
+        "Antonio Canova",
+        "Auguste Rodin",
+        "Gian Lorenzo Bernini",
+        "Michelangelo"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Rodin originally conceived the figure as part of The Gates of Hell.",
+      "source": "https://www.musee-rodin.fr/en/musee/collections/oeuvres/penseur-meudon"
+    },
+    {
+      "id": "game_008_q14",
+      "level": 14,
+      "difficulty": "expert",
+      "category": "Literature",
+      "question": "Which novel follows Russian aristocratic families during the Napoleonic Wars?",
+      "options": [
+        "War and Peace",
+        "Dr Zhivago",
+        "Crime and Punishment",
+        "Anna Karenina"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "Leo Tolstoy's War and Peace depicts Russian society during the Napoleonic era, including the invasion of 1812.",
+      "source": null
+    },
+    {
+      "id": "game_008_q15",
+      "level": 15,
+      "difficulty": "expert",
+      "category": "World geography",
+      "question": "Which country has coastlines on both the Red Sea and the Persian Gulf?",
+      "options": [
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Oman",
+        "Yemen"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "Saudi Arabia lies between the Red Sea to its west and the Persian Gulf to its east.",
+      "source": null
+    }
+  ]
+}

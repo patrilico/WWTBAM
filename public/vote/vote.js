@@ -10,6 +10,8 @@
   // crypto.randomUUID is unavailable over plain http on a LAN address.
   var voterId = G.storage('voterId') || G.storage('voterId', Date.now().toString(36) + Math.random().toString(36).slice(2, 12));
   var socket = window.io({ auth: { role: 'audience', voterId: voterId } });
+  var lang = 'en';
+  var T = function (key) { return G.t(lang, key); };
   var round = null;
   var mine = null;
 
@@ -28,7 +30,7 @@
         if (!result.ok) { $('#note').textContent = result.error; return; }
         mine = i;
         mark();
-        $('#note').textContent = 'Vote received. You can change it until voting closes.';
+        $('#note').textContent = T('voteReceived');
       });
     });
     $('#choices').appendChild(button);
@@ -40,13 +42,14 @@
   }
 
   socket.on('state', function (s) {
+    lang = s.language || 'en';
     $('#title').textContent = s.title;
     var o = s.overlay && s.overlay.type === 'audience' ? s.overlay : null;
     var live = !!o && o.mode === 'live' && !!s.question;
     $('#choices').hidden = !live;
     $('#question').hidden = !live;
     if (!live) {
-      $('#message').textContent = 'Stand by. Voting opens when the contestant asks the audience.';
+      $('#message').textContent = T('standBy');
       $('#note').textContent = '';
       return;
     }
@@ -56,8 +59,8 @@
       $('#note').textContent = '';
     }
     var voting = o.status === 'voting' && !s.paused;
-    $('#message').textContent = o.status === 'results' ? 'Voting closed. Here is how the room voted.'
-      : voting ? 'Cast your vote now' : 'Voting is paused';
+    $('#message').textContent = o.status === 'results' ? T('votingClosed')
+      : voting ? T('castVote') : T('votingPaused');
     $('#question').textContent = s.question.text;
     choices.forEach(function (c, i) {
       var removed = s.question.removed.indexOf(i) >= 0;
@@ -71,5 +74,5 @@
     mark();
   });
 
-  socket.on('disconnect', function () { $('#message').textContent = 'Reconnecting…'; });
+  socket.on('disconnect', function () { $('#message').textContent = T('reconnecting'); });
 })();

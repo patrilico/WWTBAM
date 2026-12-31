@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "italiano_A2_quiz_2",
+  "title": "Italiano A2 — Quiz 2",
+  "language": "it",
+  "currency": "€",
+  "questions": [
+    {
+      "id": "italiano_a2_02_q01",
+      "level": 1,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Quando piove, apro l'_____ per non bagnarmi.",
+      "options": [
+        "orologio",
+        "armadio",
+        "ombrello",
+        "astuccio"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «ombrello».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q02",
+      "level": 2,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Tu _____ una sorella? (avere)",
+      "options": [
+        "hai",
+        "ha",
+        "ho",
+        "hanno"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «hai».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q03",
+      "level": 3,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Gennaio è il primo _____ dell'anno.",
+      "options": [
+        "giorno",
+        "secolo",
+        "minuto",
+        "mese"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «mese».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q04",
+      "level": 4,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Luca porta una camicia _____. (bianco)",
+      "options": [
+        "bianchi",
+        "bianca",
+        "bianco",
+        "bianche"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «bianca».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q05",
+      "level": 5,
+      "difficulty": "easy",
+      "category": "Italiano A2",
+      "question": "Noi _____ in autobus al lavoro. (andare)",
+      "options": [
+        "andate",
+        "vanno",
+        "andiamo",
+        "vai"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «andiamo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q06",
+      "level": 6,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Il tavolo è sopra il gatto. Il gatto è _____ il tavolo.",
+      "options": [
+        "sopra",
+        "sotto",
+        "dentro",
+        "dietro"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «sotto».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q07",
+      "level": 7,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Scusi, quanto _____ questo biglietto? (costare)",
+      "options": [
+        "costa",
+        "costano",
+        "costi",
+        "costiamo"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «costa».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q08",
+      "level": 8,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Oggi è lunedì. Il giorno dopo domani sarà _____.",
+      "options": [
+        "martedì",
+        "giovedì",
+        "venerdì",
+        "mercoledì"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «mercoledì».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q09",
+      "level": 9,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Ieri sera Alessandro _____ una pizza. (mangiare, passato prossimo)",
+      "options": [
+        "è mangiato",
+        "ha mangiato",
+        "hanno mangiato",
+        "ho mangiato"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «ha mangiato».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q10",
+      "level": 10,
+      "difficulty": "medium",
+      "category": "Italiano A2",
+      "question": "Vado _____ supermercato a fare la spesa.",
+      "options": [
+        "alla",
+        "allo",
+        "al",
+        "ai"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «al».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q11",
+      "level": 11,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Compri il giornale ogni mattina? Sì, _____ compro prima di andare al lavoro. (pronome diretto)",
+      "options": [
+        "la",
+        "li",
+        "le",
+        "lo"
+      ],
+      "correctAnswerIndex": 3,
+      "explanation": "La risposta corretta è «lo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q12",
+      "level": 12,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Sabato scorso Paolo e Marco _____ arrivati in ritardo.",
+      "options": [
+        "sono",
+        "hanno",
+        "siamo",
+        "siete"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «sono».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q13",
+      "level": 13,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Quando ero piccola, non _____ mai il caffè. (bere, imperfetto)",
+      "options": [
+        "beveva",
+        "bevevi",
+        "bevevo",
+        "bevevano"
+      ],
+      "correctAnswerIndex": 2,
+      "explanation": "La risposta corretta è «bevevo».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q14",
+      "level": 14,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Il biglietto di Anna costa 20 euro e il mio 40 euro. Il mio biglietto è _____ costoso del suo.",
+      "options": [
+        "meno",
+        "più",
+        "molto",
+        "tanto"
+      ],
+      "correctAnswerIndex": 1,
+      "explanation": "La risposta corretta è «più».",
+      "source": null
+    },
+    {
+      "id": "italiano_a2_02_q15",
+      "level": 15,
+      "difficulty": "hard",
+      "category": "Italiano A2",
+      "question": "Luca e io ci _____ svegliati presto stamattina. (passato prossimo)",
+      "options": [
+        "siamo",
+        "abbiamo",
+        "sono",
+        "siete"
+      ],
+      "correctAnswerIndex": 0,
+      "explanation": "La risposta corretta è «siamo».",
+      "source": null
+    }
+  ]
+}

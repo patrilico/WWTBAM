@@ -12,11 +12,11 @@
       "question": "How many squares are on a standard chessboard?",
       "options": [
         "72",
+        "64",
         "81",
-        "48",
-        "64"
+        "48"
       ],
-      "correctAnswerIndex": 3,
+      "correctAnswerIndex": 1,
       "explanation": "The board has eight rows and eight columns: 8 × 8 = 64 squares.",
       "source": null
     },
